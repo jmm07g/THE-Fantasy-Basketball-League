@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:39:46.694231Z",
+  "generated_at": "2026-12-08T02:46:49.230694Z",
   "league_id": 249846,
   "season_year": 2027,
   "current_week": 8,
@@ -27,7 +27,7 @@
           "name": "Jamal Murray",
           "pro_team": "DEN",
           "lineup_slot": "UT",
-          "injury_status": "ACTIVE"
+          "injury_status": "DAY_TO_DAY"
         },
         {
           "player_id": 4701230,
@@ -41,7 +41,7 @@
           "name": "Stephen Curry",
           "pro_team": "GSW",
           "lineup_slot": "G",
-          "injury_status": "OUT"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4871144,
@@ -118,7 +118,7 @@
           "name": "Coby White",
           "pro_team": "CHA",
           "lineup_slot": "SG",
-          "injury_status": "DAY_TO_DAY"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4683678,
@@ -278,7 +278,7 @@
           "name": "Josh Giddey",
           "pro_team": "CHI",
           "lineup_slot": "G",
-          "injury_status": "ACTIVE"
+          "injury_status": "OUT"
         },
         {
           "player_id": 4066457,
@@ -327,7 +327,7 @@
           "name": "Egor Demin",
           "pro_team": "BKN",
           "lineup_slot": "UT",
-          "injury_status": "DAY_TO_DAY"
+          "injury_status": "ACTIVE"
         },
         {
           "player_id": 4397424,
@@ -357,7 +357,7 @@
           "player_id": 3934672,
           "name": "Jalen Brunson",
           "pro_team": "NYK",
-          "lineup_slot": "PG",
+          "lineup_slot": "UT",
           "injury_status": "ACTIVE"
         },
         {
@@ -385,14 +385,14 @@
           "player_id": 3934719,
           "name": "OG Anunoby",
           "pro_team": "NYK",
-          "lineup_slot": "SF",
+          "lineup_slot": "PF",
           "injury_status": "DAY_TO_DAY"
         },
         {
           "player_id": 5160992,
           "name": "Alex Sarr",
           "pro_team": "WAS",
-          "lineup_slot": "PF",
+          "lineup_slot": "BE",
           "injury_status": "ACTIVE"
         },
         {
@@ -413,28 +413,28 @@
           "player_id": 4395724,
           "name": "Immanuel Quickley",
           "pro_team": "TOR",
-          "lineup_slot": "BE",
+          "lineup_slot": "PG",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 4845367,
           "name": "Stephon Castle",
           "pro_team": "SAS",
-          "lineup_slot": "UT",
+          "lineup_slot": "G",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 5041955,
           "name": "Darryn Peterson",
           "pro_team": "UTA",
-          "lineup_slot": "SG",
+          "lineup_slot": "UT",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 4397136,
           "name": "Saddiq Bey",
           "pro_team": "NOP",
-          "lineup_slot": "F",
+          "lineup_slot": "SF",
           "injury_status": "ACTIVE"
         },
         {
@@ -448,21 +448,21 @@
           "player_id": 3064440,
           "name": "Zach LaVine",
           "pro_team": "SAC",
-          "lineup_slot": "G",
+          "lineup_slot": "F",
           "injury_status": "OUT"
         },
         {
           "player_id": 5107199,
           "name": "Daniss Jenkins",
           "pro_team": "DET",
-          "lineup_slot": "UT",
+          "lineup_slot": "BE",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 3133603,
           "name": "Kelly Oubre Jr.",
           "pro_team": "IND",
-          "lineup_slot": "BE",
+          "lineup_slot": "SG",
           "injury_status": "ACTIVE"
         }
       ],
@@ -773,7 +773,7 @@
           "name": "Cedric Coward",
           "pro_team": "MEM",
           "lineup_slot": "BE",
-          "injury_status": "ACTIVE"
+          "injury_status": "DAY_TO_DAY"
         },
         {
           "player_id": 4869780,
@@ -794,7 +794,7 @@
           "name": "Klay Thompson",
           "pro_team": "MIA",
           "lineup_slot": "G",
-          "injury_status": "ACTIVE"
+          "injury_status": "DAY_TO_DAY"
         },
         {
           "player_id": 4278562,
@@ -867,7 +867,7 @@
           "name": "Ty Jerome",
           "pro_team": "MEM",
           "lineup_slot": "PG",
-          "injury_status": "ACTIVE"
+          "injury_status": "DAY_TO_DAY"
         },
         {
           "player_id": 4277961,
@@ -967,14 +967,14 @@
           "player_id": 5104157,
           "name": "Victor Wembanyama",
           "pro_team": "SAS",
-          "lineup_slot": "UT",
+          "lineup_slot": "C",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 4278073,
           "name": "Shai Gilgeous-Alexander",
           "pro_team": "OKC",
-          "lineup_slot": "G",
+          "lineup_slot": "PG",
           "injury_status": "ACTIVE"
         },
         {
@@ -995,7 +995,7 @@
           "player_id": 4709138,
           "name": "Brandin Podziemski",
           "pro_team": "GSW",
-          "lineup_slot": "PG",
+          "lineup_slot": "G",
           "injury_status": "ACTIVE"
         },
         {
@@ -1044,7 +1044,7 @@
           "player_id": 3134908,
           "name": "Jakob Poeltl",
           "pro_team": "TOR",
-          "lineup_slot": "C",
+          "lineup_slot": "UT",
           "injury_status": "ACTIVE"
         },
         {
@@ -1068,42 +1068,42 @@
           "player_id": 3908809,
           "name": "Donovan Mitchell",
           "pro_team": "CLE",
-          "lineup_slot": "PG",
+          "lineup_slot": "UT",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 3032977,
           "name": "Giannis Antetokounmpo",
           "pro_team": "MIA",
-          "lineup_slot": "PF",
+          "lineup_slot": "C",
           "injury_status": "DAY_TO_DAY"
         },
         {
           "player_id": 3149673,
           "name": "Pascal Siakam",
           "pro_team": "IND",
-          "lineup_slot": "BE",
+          "lineup_slot": "PF",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 4066328,
           "name": "Jarrett Allen",
           "pro_team": "CLE",
-          "lineup_slot": "C",
+          "lineup_slot": "BE",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 4711294,
           "name": "Matas Buzelis",
           "pro_team": "CHI",
-          "lineup_slot": "UT",
+          "lineup_slot": "SF",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 2595516,
           "name": "Norman Powell",
           "pro_team": "CHI",
-          "lineup_slot": "BE",
+          "lineup_slot": "G",
           "injury_status": "OUT"
         },
         {
@@ -1117,7 +1117,7 @@
           "player_id": 4432165,
           "name": "Jalen Suggs",
           "pro_team": "ORL",
-          "lineup_slot": "G",
+          "lineup_slot": "BE",
           "injury_status": "ACTIVE"
         },
         {
@@ -1131,35 +1131,35 @@
           "player_id": 4395712,
           "name": "Andrew Nembhard",
           "pro_team": "IND",
-          "lineup_slot": "BE",
+          "lineup_slot": "PG",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 4433192,
           "name": "Tari Eason",
           "pro_team": "HOU",
-          "lineup_slot": "SF",
+          "lineup_slot": "BE",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 3032976,
           "name": "Rudy Gobert",
           "pro_team": "MIN",
-          "lineup_slot": "UT",
+          "lineup_slot": "BE",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 3992,
           "name": "James Harden",
           "pro_team": "CLE",
-          "lineup_slot": "SG",
+          "lineup_slot": "UT",
           "injury_status": "ACTIVE"
         },
         {
           "player_id": 4277956,
           "name": "Jordan Poole",
           "pro_team": "NOP",
-          "lineup_slot": "BE",
+          "lineup_slot": "SG",
           "injury_status": "ACTIVE"
         }
       ],
@@ -1438,8 +1438,8 @@
       }
     },
     {
-      "player_id": 4397140,
-      "name": "Kevin Porter Jr.",
+      "player_id": 4278067,
+      "name": "Nic Claxton",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -1453,8 +1453,8 @@
       }
     },
     {
-      "player_id": 4278067,
-      "name": "Nic Claxton",
+      "player_id": 4397140,
+      "name": "Kevin Porter Jr.",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -1573,21 +1573,6 @@
       }
     },
     {
-      "player_id": 3138196,
-      "name": "Cameron Johnson",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
       "player_id": 4601023,
       "name": "Oso Ighodaro",
       "percent_owned": null,
@@ -1603,8 +1588,8 @@
       }
     },
     {
-      "player_id": 4351851,
-      "name": "Anfernee Simons",
+      "player_id": 3138196,
+      "name": "Cameron Johnson",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -1633,8 +1618,38 @@
       }
     },
     {
+      "player_id": 4351851,
+      "name": "Anfernee Simons",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
       "player_id": 4431679,
       "name": "Precious Achiuwa",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 3064482,
+      "name": "Bobby Portis",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -1663,8 +1678,8 @@
       }
     },
     {
-      "player_id": 3064482,
-      "name": "Bobby Portis",
+      "player_id": 5101761,
+      "name": "Mikel Brown Jr.",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -1723,8 +1738,8 @@
       }
     },
     {
-      "player_id": 5101761,
-      "name": "Mikel Brown Jr.",
+      "player_id": 5112087,
+      "name": "Jaylen Wells",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -1753,21 +1768,6 @@
       }
     },
     {
-      "player_id": 5112087,
-      "name": "Jaylen Wells",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
       "player_id": 2530530,
       "name": "T.J. McConnell",
       "percent_owned": null,
@@ -1783,8 +1783,8 @@
       }
     },
     {
-      "player_id": 5254165,
-      "name": "Keaton Wagler",
+      "player_id": 4278129,
+      "name": "Deandre Ayton",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -1798,8 +1798,8 @@
       }
     },
     {
-      "player_id": 4278129,
-      "name": "Deandre Ayton",
+      "player_id": 5254165,
+      "name": "Keaton Wagler",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -1843,36 +1843,6 @@
       }
     },
     {
-      "player_id": 4592691,
-      "name": "Jake LaRavia",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 3907498,
-      "name": "Matisse Thybulle",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
       "player_id": 2991070,
       "name": "Jerami Grant",
       "percent_owned": null,
@@ -1888,8 +1858,8 @@
       }
     },
     {
-      "player_id": 5211175,
-      "name": "Zaccharie Risacher",
+      "player_id": 4592691,
+      "name": "Jake LaRavia",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -1918,23 +1888,8 @@
       }
     },
     {
-      "player_id": 4914336,
-      "name": "Shaedon Sharpe",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 4683692,
-      "name": "Cason Wallace",
+      "player_id": 3907498,
+      "name": "Matisse Thybulle",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -1963,21 +1918,6 @@
       }
     },
     {
-      "player_id": 4997526,
-      "name": "Ousmane Dieng",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
       "player_id": 4601025,
       "name": "Pelle Larsson",
       "percent_owned": null,
@@ -1993,8 +1933,8 @@
       }
     },
     {
-      "player_id": 4683634,
-      "name": "Bennedict Mathurin",
+      "player_id": 4914336,
+      "name": "Shaedon Sharpe",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2008,8 +1948,53 @@
       }
     },
     {
-      "player_id": 4277919,
-      "name": "Mo Bamba",
+      "player_id": 5149115,
+      "name": "Allen Graves",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 5211175,
+      "name": "Zaccharie Risacher",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4683692,
+      "name": "Cason Wallace",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4683634,
+      "name": "Bennedict Mathurin",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2053,8 +2038,23 @@
       }
     },
     {
-      "player_id": 4066372,
-      "name": "Kevin Huerter",
+      "player_id": 4277919,
+      "name": "Mo Bamba",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4997526,
+      "name": "Ousmane Dieng",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2083,98 +2083,8 @@
       }
     },
     {
-      "player_id": 4593125,
-      "name": "Santi Aldama",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 4278580,
-      "name": "Sandro Mamukelashvili",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 5149115,
-      "name": "Allen Graves",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 4683688,
-      "name": "Dereck Lively II",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 5279133,
-      "name": "Joan Beringer",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 3136776,
-      "name": "D'Angelo Russell",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 4432170,
-      "name": "Isaiah Jackson",
+      "player_id": 4066372,
+      "name": "Kevin Huerter",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2203,8 +2113,68 @@
       }
     },
     {
-      "player_id": 3914044,
-      "name": "Landry Shamet",
+      "player_id": 4593125,
+      "name": "Santi Aldama",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4683688,
+      "name": "Dereck Lively II",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4278580,
+      "name": "Sandro Mamukelashvili",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 3136776,
+      "name": "D'Angelo Russell",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 5279133,
+      "name": "Joan Beringer",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2233,8 +2203,8 @@
       }
     },
     {
-      "player_id": 5104155,
-      "name": "Bilal Coulibaly",
+      "player_id": 4432170,
+      "name": "Isaiah Jackson",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2278,8 +2248,38 @@
       }
     },
     {
-      "player_id": 4397020,
-      "name": "Luguentz Dort",
+      "player_id": 3914044,
+      "name": "Landry Shamet",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4594326,
+      "name": "Kris Murray",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 5104155,
+      "name": "Bilal Coulibaly",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2308,8 +2308,8 @@
       }
     },
     {
-      "player_id": 4066211,
-      "name": "Robert Williams III",
+      "player_id": 4397020,
+      "name": "Luguentz Dort",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2323,8 +2323,8 @@
       }
     },
     {
-      "player_id": 4594326,
-      "name": "Kris Murray",
+      "player_id": 4066211,
+      "name": "Robert Williams III",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2383,8 +2383,8 @@
       }
     },
     {
-      "player_id": 4065804,
-      "name": "Sam Hauser",
+      "player_id": 4683774,
+      "name": "Bronny James",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2398,8 +2398,8 @@
       }
     },
     {
-      "player_id": 4683774,
-      "name": "Bronny James",
+      "player_id": 4065804,
+      "name": "Sam Hauser",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2428,21 +2428,6 @@
       }
     },
     {
-      "player_id": 4898371,
-      "name": "Maxime Raynaud",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
       "player_id": 4433137,
       "name": "Ziaire Williams",
       "percent_owned": null,
@@ -2458,23 +2443,8 @@
       }
     },
     {
-      "player_id": 4683747,
-      "name": "Jaylon Tyson",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 5023693,
-      "name": "Tyrese Proctor",
+      "player_id": 4898371,
+      "name": "Maxime Raynaud",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2503,8 +2473,53 @@
       }
     },
     {
+      "player_id": 5023693,
+      "name": "Tyrese Proctor",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4683747,
+      "name": "Jaylon Tyson",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
       "player_id": 2581018,
       "name": "Kentavious Caldwell-Pope",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4576060,
+      "name": "Ryan Kalkbrenner",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2548,53 +2563,8 @@
       }
     },
     {
-      "player_id": 4576060,
-      "name": "Ryan Kalkbrenner",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 4065778,
-      "name": "Max Strus",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
       "player_id": 4896372,
       "name": "Walter Clayton Jr.",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 3138160,
-      "name": "Caleb Martin",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2623,8 +2593,38 @@
       }
     },
     {
-      "player_id": 5081727,
-      "name": "Sidy Cissoko",
+      "player_id": 4065778,
+      "name": "Max Strus",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 3138160,
+      "name": "Caleb Martin",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4277813,
+      "name": "Herbert Jones",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2653,8 +2653,8 @@
       }
     },
     {
-      "player_id": 4432582,
-      "name": "Max Christie",
+      "player_id": 4845374,
+      "name": "Bub Carrington",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2668,8 +2668,8 @@
       }
     },
     {
-      "player_id": 4845374,
-      "name": "Bub Carrington",
+      "player_id": 4432582,
+      "name": "Max Christie",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2698,8 +2698,8 @@
       }
     },
     {
-      "player_id": 4277813,
-      "name": "Herbert Jones",
+      "player_id": 5081727,
+      "name": "Sidy Cissoko",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2743,8 +2743,8 @@
       }
     },
     {
-      "player_id": 5214640,
-      "name": "Kasparas Jakucionis",
+      "player_id": 4684806,
+      "name": "Taylor Hendricks",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2803,8 +2803,38 @@
       }
     },
     {
+      "player_id": 5214640,
+      "name": "Kasparas Jakucionis",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
       "player_id": 2990992,
       "name": "Marcus Smart",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4712896,
+      "name": "Noah Clowney",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2833,21 +2863,6 @@
       }
     },
     {
-      "player_id": 4997528,
-      "name": "Nikola Jovic",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
       "player_id": 5060701,
       "name": "Christian Anderson",
       "percent_owned": null,
@@ -2863,8 +2878,38 @@
       }
     },
     {
-      "player_id": 4684806,
-      "name": "Taylor Hendricks",
+      "player_id": 4997528,
+      "name": "Nikola Jovic",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4997536,
+      "name": "Gui Santos",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 5105550,
+      "name": "GG Jackson",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2908,8 +2953,8 @@
       }
     },
     {
-      "player_id": 5105550,
-      "name": "GG Jackson",
+      "player_id": 5061568,
+      "name": "Carter Bryant",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2923,8 +2968,8 @@
       }
     },
     {
-      "player_id": 4712896,
-      "name": "Noah Clowney",
+      "player_id": 4683689,
+      "name": "Jordan Walsh",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -2968,38 +3013,23 @@
       }
     },
     {
-      "player_id": 4997536,
-      "name": "Gui Santos",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 5061568,
-      "name": "Carter Bryant",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
       "player_id": 3913174,
       "name": "Luke Kennard",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4593841,
+      "name": "Baylor Scheierman",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -3043,23 +3073,8 @@
       }
     },
     {
-      "player_id": 4593841,
-      "name": "Baylor Scheierman",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 3150844,
-      "name": "Moritz Wagner",
+      "player_id": 4576086,
+      "name": "Bryce McGowens",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -3075,6 +3090,21 @@
     {
       "player_id": 4397040,
       "name": "Brandon Williams",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 3150844,
+      "name": "Moritz Wagner",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -3118,8 +3148,8 @@
       }
     },
     {
-      "player_id": 3907387,
-      "name": "Ben Simmons",
+      "player_id": 4432822,
+      "name": "Isaac Okoro",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -3133,8 +3163,8 @@
       }
     },
     {
-      "player_id": 4432822,
-      "name": "Isaac Okoro",
+      "player_id": 3907387,
+      "name": "Ben Simmons",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -3163,8 +3193,8 @@
       }
     },
     {
-      "player_id": 4683689,
-      "name": "Jordan Walsh",
+      "player_id": 4702177,
+      "name": "Keon Ellis",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -3193,8 +3223,8 @@
       }
     },
     {
-      "player_id": 4702177,
-      "name": "Keon Ellis",
+      "player_id": 5107157,
+      "name": "Ryan Conwell",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -3210,21 +3240,6 @@
     {
       "player_id": 4683771,
       "name": "Ronald Holland II",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 4576086,
-      "name": "Bryce McGowens",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -3270,21 +3285,6 @@
     {
       "player_id": 2596112,
       "name": "Javonte Green",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 5107157,
-      "name": "Ryan Conwell",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -3373,21 +3373,6 @@
       }
     },
     {
-      "player_id": 5105637,
-      "name": "Adem Bona",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
       "player_id": 6578,
       "name": "Harrison Barnes",
       "percent_owned": null,
@@ -3418,8 +3403,23 @@
       }
     },
     {
-      "player_id": 3133602,
-      "name": "Svi Mykhailiuk",
+      "player_id": 5105637,
+      "name": "Adem Bona",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 4280151,
+      "name": "Corey Kispert",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -3435,6 +3435,21 @@
     {
       "player_id": 4431687,
       "name": "Patrick Williams",
+      "percent_owned": null,
+      "stats": {
+        "FG%": null,
+        "FT%": null,
+        "3PM": null,
+        "REB": null,
+        "AST": null,
+        "STL": null,
+        "BLK": null,
+        "PTS": null
+      }
+    },
+    {
+      "player_id": 3133602,
+      "name": "Svi Mykhailiuk",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -3613,23 +3628,8 @@
       }
     },
     {
-      "player_id": 4280151,
-      "name": "Corey Kispert",
-      "percent_owned": null,
-      "stats": {
-        "FG%": null,
-        "FT%": null,
-        "3PM": null,
-        "REB": null,
-        "AST": null,
-        "STL": null,
-        "BLK": null,
-        "PTS": null
-      }
-    },
-    {
-      "player_id": 5279129,
-      "name": "Sergio de Larrea",
+      "player_id": 4066218,
+      "name": "Grant Williams",
       "percent_owned": null,
       "stats": {
         "FG%": null,
@@ -3730,22 +3730,6 @@
       "team_name": "Go Hog Wild",
       "action": "DROPPED",
       "player": "Charles Bassey",
-      "player_id": null
-    },
-    {
-      "date": 1796390088494,
-      "team_id": 10,
-      "team_name": "Y'all Seen Chris's Team?",
-      "action": "FA ADDED",
-      "player": "Dominick Barlow",
-      "player_id": null
-    },
-    {
-      "date": 1796390088494,
-      "team_id": 10,
-      "team_name": "Y'all Seen Chris's Team?",
-      "action": "DROPPED",
-      "player": "Bilal Coulibaly",
       "player_id": null
     }
   ],
@@ -8117,13 +8101,13 @@
       "players": [
         {
           "name": "Nikola Jokic",
-          "zTotal": 9.4,
+          "zTotal": 9.43,
           "cats": {
             "FG%": 0.72,
             "FT%": 1.05,
             "3PM": -0.38,
             "REB": 2.35,
-            "AST": 2.64,
+            "AST": 2.66,
             "STL": 1.1,
             "BLK": 0.47,
             "PTS": 1.46
@@ -8132,58 +8116,43 @@
         },
         {
           "name": "Jayson Tatum",
-          "zTotal": 4.66,
+          "zTotal": 4.68,
           "cats": {
             "FG%": -0.65,
             "FT%": 0.48,
             "3PM": 0.92,
-            "REB": 0.66,
-            "AST": 1.59,
+            "REB": 0.67,
+            "AST": 1.61,
             "STL": -0.27,
             "BLK": 0.18,
-            "PTS": 1.75
+            "PTS": 1.74
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Franz Wagner",
-          "zTotal": 4.07,
+          "zTotal": 4.1,
           "cats": {
             "FG%": 0.04,
             "FT%": 0.59,
             "3PM": -0.53,
-            "REB": 0.64,
-            "AST": 2.07,
+            "REB": 0.65,
+            "AST": 2.09,
             "STL": 0.15,
-            "BLK": -0.5,
-            "PTS": 1.61
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
-          "name": "Davion Mitchell",
-          "zTotal": 2.46,
-          "cats": {
-            "FG%": 0.63,
-            "FT%": -0.76,
-            "3PM": 0.63,
-            "REB": -1.25,
-            "AST": 2.62,
-            "STL": 0.57,
-            "BLK": -0.11,
-            "PTS": 0.12
+            "BLK": -0.49,
+            "PTS": 1.6
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Kyrie Irving",
-          "zTotal": 2.06,
+          "zTotal": 2.07,
           "cats": {
             "FG%": -0.58,
             "FT%": 1.0,
             "3PM": 1.14,
-            "REB": -0.71,
-            "AST": 0.63,
+            "REB": -0.7,
+            "AST": 0.64,
             "STL": 0.19,
             "BLK": -0.37,
             "PTS": 0.75
@@ -8191,118 +8160,133 @@
           "injury_status": "ACTIVE"
         },
         {
+          "name": "Davion Mitchell",
+          "zTotal": 1.99,
+          "cats": {
+            "FG%": 0.49,
+            "FT%": -0.81,
+            "3PM": 0.57,
+            "REB": -1.25,
+            "AST": 2.62,
+            "STL": 0.45,
+            "BLK": -0.16,
+            "PTS": 0.08
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
           "name": "VJ Edgecombe",
-          "zTotal": 1.18,
+          "zTotal": 1.2,
           "cats": {
             "FG%": -0.19,
             "FT%": 0.21,
             "3PM": -0.02,
             "REB": 0.22,
-            "AST": 0.47,
+            "AST": 0.48,
             "STL": 1.2,
             "BLK": -0.39,
-            "PTS": -0.32
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
-          "name": "Anthony Black",
-          "zTotal": 0.61,
-          "cats": {
-            "FG%": -0.65,
-            "FT%": -0.59,
-            "3PM": -0.13,
-            "REB": -0.12,
-            "AST": 0.75,
-            "STL": 1.38,
-            "BLK": 0.28,
-            "PTS": -0.32
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
-          "name": "Jabari Smith Jr.",
-          "zTotal": 0.41,
-          "cats": {
-            "FG%": 0.17,
-            "FT%": 0.57,
-            "3PM": 0.6,
-            "REB": 0.31,
-            "AST": -0.86,
-            "STL": -0.74,
-            "BLK": 0.4,
-            "PTS": -0.05
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
-          "name": "Ajay Mitchell",
-          "zTotal": -0.95,
-          "cats": {
-            "FG%": 0.17,
-            "FT%": 0.3,
-            "3PM": -0.67,
-            "REB": -0.77,
-            "AST": 0.14,
-            "STL": 0.26,
-            "BLK": -0.59,
-            "PTS": 0.22
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
-          "name": "Collin Murray-Boyles",
-          "zTotal": -1.83,
-          "cats": {
-            "FG%": -0.16,
-            "FT%": 0.07,
-            "3PM": -1.29,
-            "REB": -0.14,
-            "AST": -1.06,
-            "STL": 0.93,
-            "BLK": 0.87,
-            "PTS": -1.05
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
-          "name": "Zach Edey",
-          "zTotal": -2.03,
-          "cats": {
-            "FG%": 1.48,
-            "FT%": 1.1,
-            "3PM": -1.68,
-            "REB": 0.58,
-            "AST": -1.43,
-            "STL": -1.67,
-            "BLK": 0.87,
-            "PTS": -1.28
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
-          "name": "Jaime Jaquez Jr.",
-          "zTotal": -3.54,
-          "cats": {
-            "FG%": -0.15,
-            "FT%": -0.49,
-            "3PM": -0.12,
-            "REB": -0.13,
-            "AST": -0.39,
-            "STL": -0.87,
-            "BLK": -1.08,
             "PTS": -0.31
           },
           "injury_status": "ACTIVE"
         },
         {
+          "name": "Anthony Black",
+          "zTotal": 0.64,
+          "cats": {
+            "FG%": -0.65,
+            "FT%": -0.59,
+            "3PM": -0.13,
+            "REB": -0.11,
+            "AST": 0.76,
+            "STL": 1.38,
+            "BLK": 0.28,
+            "PTS": -0.31
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
+          "name": "Jabari Smith Jr.",
+          "zTotal": 0.42,
+          "cats": {
+            "FG%": 0.17,
+            "FT%": 0.56,
+            "3PM": 0.6,
+            "REB": 0.31,
+            "AST": -0.86,
+            "STL": -0.73,
+            "BLK": 0.4,
+            "PTS": -0.04
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
+          "name": "Ajay Mitchell",
+          "zTotal": -0.93,
+          "cats": {
+            "FG%": 0.17,
+            "FT%": 0.3,
+            "3PM": -0.67,
+            "REB": -0.76,
+            "AST": 0.15,
+            "STL": 0.26,
+            "BLK": -0.59,
+            "PTS": 0.23
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
+          "name": "Collin Murray-Boyles",
+          "zTotal": -1.94,
+          "cats": {
+            "FG%": -0.19,
+            "FT%": -0.04,
+            "3PM": -1.26,
+            "REB": -0.18,
+            "AST": -1.05,
+            "STL": 0.88,
+            "BLK": 0.97,
+            "PTS": -1.07
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
+          "name": "Zach Edey",
+          "zTotal": -2.02,
+          "cats": {
+            "FG%": 1.47,
+            "FT%": 1.1,
+            "3PM": -1.68,
+            "REB": 0.58,
+            "AST": -1.43,
+            "STL": -1.66,
+            "BLK": 0.87,
+            "PTS": -1.27
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
+          "name": "Jaime Jaquez Jr.",
+          "zTotal": -3.52,
+          "cats": {
+            "FG%": -0.15,
+            "FT%": -0.49,
+            "3PM": -0.12,
+            "REB": -0.13,
+            "AST": -0.38,
+            "STL": -0.87,
+            "BLK": -1.08,
+            "PTS": -0.3
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
           "name": "Dillon Brooks",
-          "zTotal": -4.04,
+          "zTotal": -4.02,
           "cats": {
             "FG%": 0.1,
             "FT%": -0.91,
             "3PM": 0.29,
-            "REB": -0.76,
+            "REB": -0.75,
             "AST": -0.66,
             "STL": -1.07,
             "BLK": -1.08,
@@ -8319,58 +8303,58 @@
       "players": [
         {
           "name": "Kawhi Leonard",
-          "zTotal": 6.18,
+          "zTotal": 6.19,
           "cats": {
             "FG%": -1.9,
-            "FT%": 2.2,
+            "FT%": 2.19,
             "3PM": 0.29,
             "REB": 0.83,
             "AST": -1.09,
-            "STL": 5.5,
-            "BLK": -0.26,
+            "STL": 5.49,
+            "BLK": -0.25,
             "PTS": 0.62
           },
           "injury_status": "OUT"
         },
         {
           "name": "Paolo Banchero",
-          "zTotal": 4.2,
+          "zTotal": 4.22,
           "cats": {
-            "FG%": 2.85,
+            "FG%": 2.84,
             "FT%": -0.93,
-            "3PM": -0.22,
-            "REB": 0.42,
-            "AST": 1.92,
+            "3PM": -0.21,
+            "REB": 0.43,
+            "AST": 1.93,
             "STL": -0.06,
-            "BLK": -1.27,
-            "PTS": 1.49
+            "BLK": -1.26,
+            "PTS": 1.48
           },
           "injury_status": "OUT"
         },
         {
           "name": "Zion Williamson",
-          "zTotal": 2.31,
+          "zTotal": 2.11,
           "cats": {
-            "FG%": 1.69,
-            "FT%": -0.59,
-            "3PM": -1.33,
-            "REB": 0.12,
-            "AST": -0.34,
-            "STL": 1.38,
-            "BLK": 0.25,
-            "PTS": 1.13
+            "FG%": 1.64,
+            "FT%": -0.57,
+            "3PM": -1.3,
+            "REB": 0.15,
+            "AST": -0.36,
+            "STL": 1.21,
+            "BLK": 0.27,
+            "PTS": 1.07
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Devin Booker",
-          "zTotal": 2.01,
+          "zTotal": 2.02,
           "cats": {
             "FG%": -0.14,
             "FT%": 1.28,
             "3PM": 0.34,
             "REB": -1.09,
-            "AST": 0.75,
+            "AST": 0.76,
             "STL": 0.04,
             "BLK": -0.71,
             "PTS": 1.54
@@ -8379,13 +8363,13 @@
         },
         {
           "name": "Kevin Durant",
-          "zTotal": 1.26,
+          "zTotal": 1.27,
           "cats": {
             "FG%": 0.65,
-            "FT%": 0.94,
+            "FT%": 0.93,
             "3PM": -0.1,
-            "REB": -0.1,
-            "AST": 0.03,
+            "REB": -0.09,
+            "AST": 0.04,
             "STL": -1.22,
             "BLK": 0.23,
             "PTS": 0.84
@@ -8394,28 +8378,28 @@
         },
         {
           "name": "Jrue Holiday",
-          "zTotal": 0.25,
+          "zTotal": 0.27,
           "cats": {
             "FG%": -0.39,
             "FT%": 0.94,
             "3PM": 0.66,
-            "REB": -0.67,
-            "AST": 0.43,
-            "STL": 0.44,
-            "BLK": -0.81,
+            "REB": -0.66,
+            "AST": 0.44,
+            "STL": 0.45,
+            "BLK": -0.8,
             "PTS": -0.37
           },
           "injury_status": "DAY_TO_DAY"
         },
         {
           "name": "Dylan Harper",
-          "zTotal": 0.21,
+          "zTotal": 0.23,
           "cats": {
-            "FG%": 0.74,
+            "FG%": 0.73,
             "FT%": 0.73,
             "3PM": -0.56,
             "REB": -0.14,
-            "AST": 0.4,
+            "AST": 0.41,
             "STL": -0.53,
             "BLK": -1.05,
             "PTS": 0.64
@@ -8424,44 +8408,44 @@
         },
         {
           "name": "Onyeka Okongwu",
-          "zTotal": -0.6,
+          "zTotal": -0.58,
           "cats": {
             "FG%": 0.1,
-            "FT%": -0.79,
+            "FT%": -0.78,
             "3PM": -0.12,
             "REB": 0.98,
             "AST": -0.66,
             "STL": -0.26,
             "BLK": 0.57,
-            "PTS": -0.42
+            "PTS": -0.41
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "CJ McCollum",
-          "zTotal": -0.6,
+          "zTotal": -0.58,
           "cats": {
-            "FG%": -0.52,
+            "FG%": -0.51,
             "FT%": 0.97,
             "3PM": 0.08,
             "REB": -0.97,
-            "AST": 0.09,
+            "AST": 0.1,
             "STL": 0.26,
-            "BLK": -0.26,
+            "BLK": -0.25,
             "PTS": -0.25
           },
           "injury_status": "OUT"
         },
         {
           "name": "De'Aaron Fox",
-          "zTotal": -1.23,
+          "zTotal": -1.2,
           "cats": {
             "FG%": -0.09,
             "FT%": 0.46,
             "3PM": -0.92,
             "REB": -0.57,
-            "AST": 1.02,
-            "STL": -0.17,
+            "AST": 1.03,
+            "STL": -0.16,
             "BLK": -0.4,
             "PTS": -0.56
           },
@@ -8469,52 +8453,52 @@
         },
         {
           "name": "Kel'el Ware",
-          "zTotal": -1.56,
+          "zTotal": -1.54,
           "cats": {
             "FG%": 0.22,
             "FT%": -0.25,
             "3PM": -0.93,
-            "REB": 0.84,
+            "REB": 0.85,
             "AST": -1.24,
             "STL": -0.52,
             "BLK": 1.26,
-            "PTS": -0.94
+            "PTS": -0.93
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "RJ Barrett",
-          "zTotal": -2.15,
+          "zTotal": -2.13,
           "cats": {
             "FG%": -0.0,
             "FT%": -1.89,
-            "3PM": -0.22,
-            "REB": 0.39,
-            "AST": 0.3,
+            "3PM": -0.21,
+            "REB": 0.4,
+            "AST": 0.31,
             "STL": -1.33,
-            "BLK": -0.26,
+            "BLK": -0.25,
             "PTS": 0.85
           },
           "injury_status": "OUT"
         },
         {
           "name": "Rui Hachimura",
-          "zTotal": -3.04,
+          "zTotal": -3.02,
           "cats": {
-            "FG%": -0.37,
+            "FG%": -0.36,
             "FT%": -1.2,
             "3PM": 0.56,
             "REB": 0.2,
             "AST": -0.92,
             "STL": -0.29,
             "BLK": -0.73,
-            "PTS": -0.29
+            "PTS": -0.28
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Mikal Bridges",
-          "zTotal": -3.65,
+          "zTotal": -3.63,
           "cats": {
             "FG%": -0.38,
             "FT%": -0.41,
@@ -8523,20 +8507,20 @@
             "AST": -0.47,
             "STL": 0.04,
             "BLK": -0.12,
-            "PTS": -1.09
+            "PTS": -1.08
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Jared McCain",
-          "zTotal": -3.66,
+          "zTotal": -3.65,
           "cats": {
             "FG%": -0.75,
             "FT%": 0.02,
             "3PM": 0.51,
-            "REB": -0.93,
+            "REB": -0.92,
             "AST": -1.04,
-            "STL": -0.45,
+            "STL": -0.44,
             "BLK": -0.74,
             "PTS": -0.3
           },
@@ -8544,15 +8528,15 @@
         },
         {
           "name": "Jalen Green",
-          "zTotal": -4.68,
+          "zTotal": -4.58,
           "cats": {
-            "FG%": -0.7,
-            "FT%": -1.12,
-            "3PM": -0.52,
-            "REB": -0.76,
-            "AST": -0.34,
-            "STL": -0.28,
-            "BLK": -0.46,
+            "FG%": -0.62,
+            "FT%": -1.01,
+            "3PM": -0.48,
+            "REB": -0.78,
+            "AST": -0.41,
+            "STL": -0.27,
+            "BLK": -0.49,
             "PTS": -0.51
           },
           "injury_status": "ACTIVE"
@@ -8566,58 +8550,58 @@
       "players": [
         {
           "name": "Victor Wembanyama",
-          "zTotal": 13.47,
+          "zTotal": 13.46,
           "cats": {
-            "FG%": 0.88,
+            "FG%": 0.87,
             "FT%": -0.11,
             "3PM": 0.43,
             "REB": 2.73,
             "AST": -0.27,
             "STL": 0.95,
             "BLK": 6.17,
-            "PTS": 2.69
+            "PTS": 2.68
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Shai Gilgeous-Alexander",
-          "zTotal": 4.16,
+          "zTotal": 4.17,
           "cats": {
             "FG%": -0.01,
             "FT%": 0.44,
             "3PM": 0.66,
-            "REB": -0.54,
-            "AST": 0.87,
+            "REB": -0.53,
+            "AST": 0.88,
             "STL": -0.46,
             "BLK": 0.48,
-            "PTS": 2.72
+            "PTS": 2.71
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Jaden McDaniels",
-          "zTotal": 3.43,
+          "zTotal": 3.44,
           "cats": {
             "FG%": 0.8,
             "FT%": 0.67,
             "3PM": -0.06,
             "REB": 0.47,
-            "AST": 0.01,
+            "AST": 0.02,
             "STL": 0.71,
             "BLK": 0.49,
-            "PTS": 0.33
+            "PTS": 0.34
           },
           "injury_status": "DAY_TO_DAY"
         },
         {
           "name": "Deni Avdija",
-          "zTotal": 2.84,
+          "zTotal": 2.86,
           "cats": {
             "FG%": 0.33,
             "FT%": -0.87,
             "3PM": 0.49,
-            "REB": 0.7,
-            "AST": 1.19,
+            "REB": 0.71,
+            "AST": 1.2,
             "STL": -0.06,
             "BLK": -0.3,
             "PTS": 1.37
@@ -8626,136 +8610,136 @@
         },
         {
           "name": "Darius Acuff Jr.",
-          "zTotal": 2.03,
+          "zTotal": 2.05,
           "cats": {
             "FG%": -0.81,
             "FT%": 0.59,
             "3PM": 1.17,
             "REB": -0.81,
-            "AST": 1.62,
-            "STL": -0.57,
+            "AST": 1.63,
+            "STL": -0.56,
             "BLK": -0.71,
-            "PTS": 1.56
+            "PTS": 1.55
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Tyler Herro",
-          "zTotal": 1.71,
+          "zTotal": 1.72,
           "cats": {
             "FG%": -0.17,
             "FT%": 0.6,
-            "3PM": 1.22,
+            "3PM": 1.21,
             "REB": -0.46,
-            "AST": 0.48,
+            "AST": 0.49,
             "STL": -0.16,
-            "BLK": -0.81,
+            "BLK": -0.8,
             "PTS": 1.01
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Day'Ron Sharpe",
-          "zTotal": 0.71,
+          "zTotal": 0.74,
           "cats": {
-            "FG%": 1.27,
+            "FG%": 1.24,
             "FT%": -0.41,
-            "3PM": -1.4,
-            "REB": 0.78,
-            "AST": 0.19,
-            "STL": 0.26,
-            "BLK": 1.14,
-            "PTS": -1.11
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
-          "name": "Brandin Podziemski",
-          "zTotal": -0.84,
-          "cats": {
-            "FG%": -0.17,
-            "FT%": -1.01,
-            "3PM": 1.04,
-            "REB": -0.42,
-            "AST": 0.0,
-            "STL": -0.06,
-            "BLK": -0.31,
-            "PTS": 0.09
+            "3PM": -1.41,
+            "REB": 0.8,
+            "AST": 0.21,
+            "STL": 0.24,
+            "BLK": 1.21,
+            "PTS": -1.14
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Daniel Gafford",
-          "zTotal": -1.09,
+          "zTotal": -1.07,
           "cats": {
-            "FG%": 2.55,
-            "FT%": -1.72,
+            "FG%": 2.54,
+            "FT%": -1.71,
             "3PM": -1.51,
             "REB": 0.09,
             "AST": -0.77,
             "STL": -0.36,
-            "BLK": 1.77,
-            "PTS": -1.13
+            "BLK": 1.76,
+            "PTS": -1.12
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Isaiah Hartenstein",
-          "zTotal": -1.26,
+          "zTotal": -1.24,
           "cats": {
-            "FG%": 0.61,
+            "FG%": 0.6,
             "FT%": -0.5,
             "3PM": -1.74,
-            "REB": 2.28,
+            "REB": 2.29,
             "AST": -0.03,
             "STL": -0.06,
             "BLK": -0.39,
-            "PTS": -1.44
+            "PTS": -1.43
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
+          "name": "Brandin Podziemski",
+          "zTotal": -1.4,
+          "cats": {
+            "FG%": -0.26,
+            "FT%": -1.28,
+            "3PM": 0.95,
+            "REB": -0.35,
+            "AST": -0.06,
+            "STL": -0.06,
+            "BLK": -0.36,
+            "PTS": 0.0
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Jakob Poeltl",
-          "zTotal": -2.06,
+          "zTotal": -1.9,
           "cats": {
-            "FG%": 1.43,
-            "FT%": -0.93,
+            "FG%": 1.53,
+            "FT%": -1.03,
             "3PM": -1.74,
             "REB": 0.75,
-            "AST": -0.81,
+            "AST": -0.84,
             "STL": -0.06,
-            "BLK": 0.44,
-            "PTS": -1.13
+            "BLK": 0.55,
+            "PTS": -1.07
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Jonathan Kuminga",
-          "zTotal": -2.6,
+          "zTotal": -2.58,
           "cats": {
-            "FG%": -0.37,
+            "FG%": -0.36,
             "FT%": -1.4,
             "3PM": -0.19,
-            "REB": 0.04,
-            "AST": -0.45,
+            "REB": 0.05,
+            "AST": -0.44,
             "STL": 0.04,
             "BLK": 0.05,
-            "PTS": -0.33
+            "PTS": -0.32
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Keegan Murray",
-          "zTotal": -4.39,
+          "zTotal": -4.37,
           "cats": {
             "FG%": -0.73,
             "FT%": -0.65,
             "3PM": -0.52,
             "REB": -0.35,
             "AST": -1.04,
-            "STL": -0.36,
+            "STL": -0.35,
             "BLK": 0.08,
-            "PTS": -0.83
+            "PTS": -0.82
           },
           "injury_status": "ACTIVE"
         }
@@ -8768,13 +8752,13 @@
       "players": [
         {
           "name": "Austin Reaves",
-          "zTotal": 2.46,
+          "zTotal": 2.47,
           "cats": {
             "FG%": 0.13,
-            "FT%": 1.26,
+            "FT%": 1.25,
             "3PM": 0.77,
-            "REB": -0.67,
-            "AST": 0.43,
+            "REB": -0.66,
+            "AST": 0.44,
             "STL": -0.06,
             "BLK": -0.79,
             "PTS": 1.39
@@ -8783,58 +8767,58 @@
         },
         {
           "name": "LaMelo Ball",
-          "zTotal": 1.79,
+          "zTotal": 1.82,
           "cats": {
-            "FG%": -0.85,
+            "FG%": -0.84,
             "FT%": -0.21,
             "3PM": 1.63,
             "REB": -0.44,
-            "AST": 1.03,
+            "AST": 1.04,
             "STL": 1.34,
-            "BLK": -0.95,
+            "BLK": -0.94,
             "PTS": 0.24
           },
           "injury_status": "OUT"
         },
         {
           "name": "Derrick White",
-          "zTotal": 0.52,
+          "zTotal": 0.55,
           "cats": {
             "FG%": -0.72,
             "FT%": 1.56,
             "3PM": 0.2,
-            "REB": -0.89,
-            "AST": 0.66,
-            "STL": 0.34,
+            "REB": -0.88,
+            "AST": 0.67,
+            "STL": 0.35,
             "BLK": -0.07,
-            "PTS": -0.57
+            "PTS": -0.56
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Brandon Miller",
-          "zTotal": 0.04,
+          "zTotal": -0.16,
           "cats": {
-            "FG%": -1.49,
-            "FT%": 0.87,
-            "3PM": 1.08,
-            "REB": -0.53,
-            "AST": -0.42,
-            "STL": -0.18,
-            "BLK": 0.08,
-            "PTS": 0.64
+            "FG%": -1.52,
+            "FT%": 0.91,
+            "3PM": 0.99,
+            "REB": -0.57,
+            "AST": -0.44,
+            "STL": -0.06,
+            "BLK": 0.01,
+            "PTS": 0.52
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Amen Thompson",
-          "zTotal": -0.65,
+          "zTotal": -0.64,
           "cats": {
             "FG%": 1.35,
             "FT%": -0.93,
             "3PM": -1.32,
             "REB": 0.5,
-            "AST": -0.23,
+            "AST": -0.22,
             "STL": -0.16,
             "BLK": 0.02,
             "PTS": 0.13
@@ -8843,42 +8827,42 @@
         },
         {
           "name": "Jaxson Hayes",
-          "zTotal": -1.01,
+          "zTotal": -1.0,
           "cats": {
-            "FG%": 2.33,
+            "FG%": 2.32,
             "FT%": -0.58,
             "3PM": -1.74,
-            "REB": 0.54,
-            "AST": -1.02,
+            "REB": 0.55,
+            "AST": -1.01,
             "STL": -0.39,
             "BLK": 0.96,
-            "PTS": -1.11
+            "PTS": -1.1
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "AJ Dybantsa",
-          "zTotal": -1.29,
+          "zTotal": -1.27,
           "cats": {
             "FG%": -0.52,
             "FT%": -0.67,
             "3PM": -0.62,
             "REB": 0.82,
             "AST": -0.31,
-            "STL": 0.17,
+            "STL": 0.18,
             "BLK": -0.41,
-            "PTS": 0.25
+            "PTS": 0.26
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Brook Lopez",
-          "zTotal": -1.78,
+          "zTotal": -1.77,
           "cats": {
             "FG%": 0.55,
             "FT%": -0.37,
             "3PM": 0.02,
-            "REB": -0.0,
+            "REB": 0.0,
             "AST": -0.95,
             "STL": -1.17,
             "BLK": 0.48,
@@ -8888,78 +8872,78 @@
         },
         {
           "name": "Julian Champagnie",
-          "zTotal": -2.11,
+          "zTotal": -2.1,
           "cats": {
             "FG%": -0.33,
             "FT%": -0.21,
-            "3PM": 1.06,
-            "REB": -0.41,
+            "3PM": 1.05,
+            "REB": -0.4,
             "AST": -1.01,
             "STL": -0.43,
             "BLK": 0.08,
-            "PTS": -0.86
+            "PTS": -0.85
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Josh Giddey",
-          "zTotal": -2.2,
+          "zTotal": -2.16,
           "cats": {
             "FG%": -0.71,
             "FT%": -1.57,
             "3PM": -0.67,
-            "REB": 0.34,
-            "AST": 2.74,
+            "REB": 0.35,
+            "AST": 2.76,
             "STL": -1.39,
             "BLK": 0.05,
-            "PTS": -0.98
+            "PTS": -0.97
           },
-          "injury_status": "ACTIVE"
+          "injury_status": "OUT"
         },
         {
           "name": "Neemias Queta",
-          "zTotal": -3.03,
+          "zTotal": -3.02,
           "cats": {
-            "FG%": 1.8,
+            "FG%": 1.79,
             "FT%": -1.68,
             "3PM": -1.46,
-            "REB": 0.77,
+            "REB": 0.78,
             "AST": -0.91,
             "STL": -1.47,
             "BLK": 0.85,
-            "PTS": -0.93
+            "PTS": -0.92
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Ja'Kobe Walter",
-          "zTotal": -4.02,
+          "zTotal": -4.21,
           "cats": {
-            "FG%": -1.0,
-            "FT%": -0.79,
-            "3PM": 0.53,
-            "REB": -0.67,
-            "AST": -0.82,
-            "STL": 0.26,
-            "BLK": -0.78,
-            "PTS": -0.75
+            "FG%": -1.01,
+            "FT%": -0.78,
+            "3PM": 0.48,
+            "REB": -0.68,
+            "AST": -0.84,
+            "STL": 0.24,
+            "BLK": -0.8,
+            "PTS": -0.81
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Egor Demin",
-          "zTotal": -4.5,
+          "zTotal": -4.76,
           "cats": {
-            "FG%": -1.58,
-            "FT%": 0.5,
-            "3PM": 0.09,
+            "FG%": -1.54,
+            "FT%": 0.57,
+            "3PM": -0.02,
             "REB": -1.32,
-            "AST": -0.34,
-            "STL": -0.21,
-            "BLK": -0.73,
-            "PTS": -0.91
+            "AST": -0.37,
+            "STL": -0.34,
+            "BLK": -0.76,
+            "PTS": -0.97
           },
-          "injury_status": "DAY_TO_DAY"
+          "injury_status": "ACTIVE"
         }
       ],
       "topContributor": "Austin Reaves",
@@ -8969,14 +8953,29 @@
       "team": "Jehn's Bucket Bandits",
       "players": [
         {
+          "name": "Tyrese Haliburton",
+          "zTotal": 5.8,
+          "cats": {
+            "FG%": 0.95,
+            "FT%": 0.94,
+            "3PM": 1.31,
+            "REB": -0.66,
+            "AST": 2.18,
+            "STL": -0.06,
+            "BLK": 0.08,
+            "PTS": 1.05
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
           "name": "Karl-Anthony Towns",
-          "zTotal": 5.0,
+          "zTotal": 5.01,
           "cats": {
             "FG%": 0.89,
             "FT%": -0.51,
             "3PM": 0.24,
             "REB": 3.18,
-            "AST": 0.26,
+            "AST": 0.27,
             "STL": -0.38,
             "BLK": 0.37,
             "PTS": 0.95
@@ -8985,13 +8984,13 @@
         },
         {
           "name": "Anthony Davis",
-          "zTotal": 4.71,
+          "zTotal": 4.72,
           "cats": {
             "FG%": 0.75,
             "FT%": 0.22,
             "3PM": -1.03,
             "REB": 2.09,
-            "AST": -0.62,
+            "AST": -0.61,
             "STL": 0.27,
             "BLK": 1.36,
             "PTS": 1.67
@@ -8999,59 +8998,44 @@
           "injury_status": "ACTIVE"
         },
         {
-          "name": "Tyrese Haliburton",
-          "zTotal": 4.3,
-          "cats": {
-            "FG%": 0.44,
-            "FT%": 0.63,
-            "3PM": 0.7,
-            "REB": -0.59,
-            "AST": 2.57,
-            "STL": -0.06,
-            "BLK": -0.05,
-            "PTS": 0.67
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
           "name": "Chet Holmgren",
-          "zTotal": 4.0,
+          "zTotal": 4.01,
           "cats": {
             "FG%": -0.84,
-            "FT%": 2.2,
+            "FT%": 2.19,
             "3PM": -1.06,
-            "REB": 1.57,
+            "REB": 1.58,
             "AST": -1.17,
             "STL": -0.8,
-            "BLK": 4.8,
-            "PTS": -0.69
+            "BLK": 4.79,
+            "PTS": -0.68
           },
           "injury_status": "OUT"
         },
         {
           "name": "LeBron James",
-          "zTotal": 2.33,
+          "zTotal": 2.35,
           "cats": {
             "FG%": 0.53,
             "FT%": -0.37,
             "3PM": -0.16,
-            "REB": 0.53,
-            "AST": 1.5,
+            "REB": 0.54,
+            "AST": 1.51,
             "STL": 0.06,
             "BLK": -0.14,
-            "PTS": 0.37
+            "PTS": 0.38
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Desmond Bane",
-          "zTotal": 1.84,
+          "zTotal": 1.85,
           "cats": {
-            "FG%": -0.56,
-            "FT%": 0.74,
-            "3PM": 2.43,
-            "REB": -0.72,
-            "AST": -0.34,
+            "FG%": -0.55,
+            "FT%": 0.73,
+            "3PM": 2.42,
+            "REB": -0.71,
+            "AST": -0.33,
             "STL": 0.16,
             "BLK": -0.36,
             "PTS": 0.49
@@ -9060,126 +9044,126 @@
         },
         {
           "name": "Ayo Dosunmu",
-          "zTotal": 1.42,
+          "zTotal": 1.43,
           "cats": {
             "FG%": 0.42,
-            "FT%": 0.74,
+            "FT%": 0.73,
             "3PM": 0.5,
             "REB": -0.54,
-            "AST": -0.05,
+            "AST": -0.04,
             "STL": 0.68,
-            "BLK": -0.68,
+            "BLK": -0.67,
             "PTS": 0.34
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Keyonte George",
-          "zTotal": 1.38,
+          "zTotal": 1.4,
           "cats": {
             "FG%": -0.38,
             "FT%": 0.49,
             "3PM": 0.65,
             "REB": -0.61,
-            "AST": 1.34,
+            "AST": 1.35,
             "STL": -0.16,
-            "BLK": -0.83,
+            "BLK": -0.82,
             "PTS": 0.88
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Cam Spencer",
-          "zTotal": 0.57,
+          "zTotal": 0.59,
           "cats": {
             "FG%": 0.73,
             "FT%": 1.54,
-            "3PM": 0.34,
+            "3PM": 0.33,
             "REB": -0.93,
-            "AST": 1.0,
-            "STL": -0.62,
+            "AST": 1.01,
+            "STL": -0.61,
             "BLK": -0.93,
-            "PTS": -0.56
+            "PTS": -0.55
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Duncan Robinson",
-          "zTotal": -0.61,
+          "zTotal": -0.6,
           "cats": {
             "FG%": -0.5,
-            "FT%": 0.71,
-            "3PM": 1.72,
+            "FT%": 0.7,
+            "3PM": 1.71,
             "REB": -1.51,
-            "AST": -0.81,
+            "AST": -0.8,
             "STL": 0.68,
             "BLK": -0.86,
-            "PTS": -0.03
+            "PTS": -0.02
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "De'Anthony Melton",
-          "zTotal": -1.28,
+          "zTotal": -1.49,
           "cats": {
-            "FG%": -1.27,
+            "FG%": -1.28,
             "FT%": 0.61,
-            "3PM": 0.53,
-            "REB": -0.65,
-            "AST": -0.22,
-            "STL": 1.0,
-            "BLK": -0.21,
-            "PTS": -1.08
+            "3PM": 0.43,
+            "REB": -0.68,
+            "AST": -0.24,
+            "STL": 1.05,
+            "BLK": -0.25,
+            "PTS": -1.13
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Aday Mara",
-          "zTotal": -3.34,
+          "zTotal": -3.32,
           "cats": {
-            "FG%": 1.96,
+            "FG%": 1.95,
             "FT%": -2.62,
             "3PM": -1.68,
             "REB": 0.83,
             "AST": -0.92,
             "STL": -1.91,
             "BLK": 1.99,
-            "PTS": -0.98
+            "PTS": -0.97
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "John Collins",
-          "zTotal": -3.56,
+          "zTotal": -3.55,
           "cats": {
             "FG%": 0.25,
-            "FT%": -0.79,
+            "FT%": -0.78,
             "3PM": -0.17,
-            "REB": -0.06,
+            "REB": -0.05,
             "AST": -1.5,
             "STL": -0.97,
             "BLK": 0.39,
-            "PTS": -0.71
+            "PTS": -0.7
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Sam Merrill",
-          "zTotal": -4.06,
+          "zTotal": -4.04,
           "cats": {
             "FG%": -0.8,
             "FT%": 0.77,
             "3PM": 0.05,
-            "REB": -1.1,
+            "REB": -1.09,
             "AST": -0.81,
             "STL": -0.06,
             "BLK": -0.79,
-            "PTS": -1.33
+            "PTS": -1.32
           },
           "injury_status": "ACTIVE"
         }
       ],
-      "topContributor": "Karl-Anthony Towns",
+      "topContributor": "Tyrese Haliburton",
       "biggestDrag": "Sam Merrill"
     },
     {
@@ -9187,13 +9171,13 @@
       "players": [
         {
           "name": "Giannis Antetokounmpo",
-          "zTotal": 5.52,
+          "zTotal": 5.53,
           "cats": {
             "FG%": 1.68,
             "FT%": -1.62,
             "3PM": -1.18,
-            "REB": 3.0,
-            "AST": 0.69,
+            "REB": 3.01,
+            "AST": 0.7,
             "STL": -0.28,
             "BLK": 1.06,
             "PTS": 2.17
@@ -9202,43 +9186,43 @@
         },
         {
           "name": "Donovan Mitchell",
-          "zTotal": 3.92,
+          "zTotal": 3.94,
           "cats": {
             "FG%": 0.16,
             "FT%": 0.09,
             "3PM": 0.75,
-            "REB": -0.41,
-            "AST": 0.8,
+            "REB": -0.4,
+            "AST": 0.81,
             "STL": 1.15,
-            "BLK": -0.26,
+            "BLK": -0.25,
             "PTS": 1.63
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Ausar Thompson",
-          "zTotal": 2.15,
+          "zTotal": 2.18,
           "cats": {
-            "FG%": 0.92,
+            "FG%": 0.91,
             "FT%": -0.46,
             "3PM": -1.74,
             "REB": 1.11,
-            "AST": 1.02,
+            "AST": 1.03,
             "STL": 1.1,
             "BLK": 1.04,
-            "PTS": -0.84
+            "PTS": -0.83
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Jimmy Butler III",
-          "zTotal": 1.71,
+          "zTotal": 1.73,
           "cats": {
-            "FG%": 0.44,
+            "FG%": 0.43,
             "FT%": 0.68,
-            "3PM": -0.91,
+            "3PM": -0.9,
             "REB": -0.02,
-            "AST": 0.71,
+            "AST": 0.72,
             "STL": 0.85,
             "BLK": -0.64,
             "PTS": 0.6
@@ -9247,13 +9231,13 @@
         },
         {
           "name": "James Harden",
-          "zTotal": 1.65,
+          "zTotal": 1.68,
           "cats": {
             "FG%": -0.98,
             "FT%": 0.96,
             "3PM": 1.16,
             "REB": -0.32,
-            "AST": 1.33,
+            "AST": 1.34,
             "STL": -0.59,
             "BLK": -0.4,
             "PTS": 0.49
@@ -9262,13 +9246,13 @@
         },
         {
           "name": "Jarrett Allen",
-          "zTotal": 0.7,
+          "zTotal": 0.71,
           "cats": {
             "FG%": 2.16,
             "FT%": -0.71,
-            "3PM": -1.59,
+            "3PM": -1.58,
             "REB": 1.34,
-            "AST": -0.92,
+            "AST": -0.91,
             "STL": -0.5,
             "BLK": 1.36,
             "PTS": -0.44
@@ -9277,44 +9261,44 @@
         },
         {
           "name": "Pascal Siakam",
-          "zTotal": -0.07,
+          "zTotal": -0.11,
           "cats": {
-            "FG%": 0.47,
-            "FT%": -0.63,
-            "3PM": 0.05,
-            "REB": 0.16,
-            "AST": -0.05,
-            "STL": -0.27,
-            "BLK": -0.98,
-            "PTS": 1.18
+            "FG%": 0.5,
+            "FT%": -0.57,
+            "3PM": 0.11,
+            "REB": 0.08,
+            "AST": -0.04,
+            "STL": -0.36,
+            "BLK": -0.99,
+            "PTS": 1.17
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Matas Buzelis",
-          "zTotal": -0.75,
+          "zTotal": -0.88,
           "cats": {
-            "FG%": -0.2,
-            "FT%": 1.0,
-            "3PM": 0.39,
-            "REB": -0.23,
-            "AST": -0.94,
-            "STL": -1.22,
-            "BLK": 0.37,
-            "PTS": 0.08
+            "FG%": -0.26,
+            "FT%": 1.02,
+            "3PM": 0.38,
+            "REB": -0.26,
+            "AST": -0.91,
+            "STL": -1.27,
+            "BLK": 0.39,
+            "PTS": 0.02
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Norman Powell",
-          "zTotal": -1.0,
+          "zTotal": -0.99,
           "cats": {
             "FG%": -0.35,
             "FT%": -0.24,
-            "3PM": 0.61,
+            "3PM": 0.6,
             "REB": -1.06,
-            "AST": -0.65,
-            "STL": 0.79,
+            "AST": -0.64,
+            "STL": 0.8,
             "BLK": -0.95,
             "PTS": 0.85
           },
@@ -9322,22 +9306,22 @@
         },
         {
           "name": "Andrew Nembhard",
-          "zTotal": -1.46,
+          "zTotal": -1.47,
           "cats": {
-            "FG%": -0.85,
+            "FG%": -0.83,
             "FT%": 0.14,
-            "3PM": 0.35,
+            "3PM": 0.29,
             "REB": -1.29,
-            "AST": 1.92,
-            "STL": -0.68,
-            "BLK": -0.82,
-            "PTS": -0.22
+            "AST": 1.89,
+            "STL": -0.53,
+            "BLK": -0.84,
+            "PTS": -0.31
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Tari Eason",
-          "zTotal": -1.64,
+          "zTotal": -1.62,
           "cats": {
             "FG%": -0.05,
             "FT%": 0.85,
@@ -9346,52 +9330,52 @@
             "AST": -1.01,
             "STL": -0.35,
             "BLK": 0.49,
-            "PTS": -1.03
+            "PTS": -1.02
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Jalen Suggs",
-          "zTotal": -3.01,
+          "zTotal": -2.98,
           "cats": {
             "FG%": -1.5,
-            "FT%": -0.79,
+            "FT%": -0.78,
             "3PM": -0.33,
             "REB": -0.09,
-            "AST": 0.43,
+            "AST": 0.44,
             "STL": 0.97,
             "BLK": -0.49,
-            "PTS": -1.21
+            "PTS": -1.2
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Jordan Poole",
-          "zTotal": -3.14,
+          "zTotal": -3.55,
           "cats": {
-            "FG%": -0.75,
+            "FG%": -0.73,
             "FT%": 1.42,
-            "3PM": 0.17,
-            "REB": -1.53,
-            "AST": -0.43,
-            "STL": -0.71,
-            "BLK": -0.79,
-            "PTS": -0.53
+            "3PM": 0.07,
+            "REB": -1.56,
+            "AST": -0.5,
+            "STL": -0.8,
+            "BLK": -0.81,
+            "PTS": -0.63
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Rudy Gobert",
-          "zTotal": -5.38,
+          "zTotal": -5.36,
           "cats": {
             "FG%": 0.58,
-            "FT%": -3.73,
+            "FT%": -3.72,
             "3PM": -1.74,
-            "REB": 1.88,
-            "AST": -0.89,
+            "REB": 1.89,
+            "AST": -0.88,
             "STL": -0.87,
             "BLK": 0.66,
-            "PTS": -1.29
+            "PTS": -1.28
           },
           "injury_status": "ACTIVE"
         }
@@ -9404,13 +9388,13 @@
       "players": [
         {
           "name": "Tyrese Maxey",
-          "zTotal": 3.28,
+          "zTotal": 3.29,
           "cats": {
-            "FG%": -0.12,
-            "FT%": 1.15,
+            "FG%": -0.11,
+            "FT%": 1.14,
             "3PM": 0.51,
             "REB": -0.82,
-            "AST": 0.99,
+            "AST": 1.0,
             "STL": 0.52,
             "BLK": -0.47,
             "PTS": 1.52
@@ -9419,28 +9403,28 @@
         },
         {
           "name": "Bam Adebayo",
-          "zTotal": 2.62,
+          "zTotal": 2.59,
           "cats": {
-            "FG%": 0.56,
-            "FT%": -0.75,
-            "3PM": -0.87,
-            "REB": 1.28,
-            "AST": 0.04,
-            "STL": 1.74,
-            "BLK": 0.08,
-            "PTS": 0.53
+            "FG%": 0.55,
+            "FT%": -0.65,
+            "3PM": -0.86,
+            "REB": 1.15,
+            "AST": -0.01,
+            "STL": 1.76,
+            "BLK": 0.11,
+            "PTS": 0.54
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Domantas Sabonis",
-          "zTotal": 1.3,
+          "zTotal": 1.32,
           "cats": {
-            "FG%": 1.75,
+            "FG%": 1.74,
             "FT%": -0.41,
-            "3PM": -1.5,
-            "REB": 3.12,
-            "AST": 0.76,
+            "3PM": -1.49,
+            "REB": 3.13,
+            "AST": 0.77,
             "STL": -1.12,
             "BLK": -1.07,
             "PTS": -0.22
@@ -9449,58 +9433,73 @@
         },
         {
           "name": "Michael Porter Jr.",
-          "zTotal": 1.07,
+          "zTotal": 1.22,
           "cats": {
-            "FG%": -0.14,
+            "FG%": -0.08,
             "FT%": -0.3,
-            "3PM": 1.61,
-            "REB": 0.54,
-            "AST": -0.89,
-            "STL": 0.16,
-            "BLK": -0.66,
+            "3PM": 1.69,
+            "REB": 0.51,
+            "AST": -0.93,
+            "STL": 0.26,
+            "BLK": -0.69,
             "PTS": 0.75
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Julius Randle",
-          "zTotal": 0.85,
+          "zTotal": 1.04,
           "cats": {
-            "FG%": 0.17,
-            "FT%": 0.18,
-            "3PM": -0.05,
-            "REB": 0.18,
+            "FG%": 0.08,
+            "FT%": 0.27,
+            "3PM": -0.03,
+            "REB": 0.19,
             "AST": 0.47,
-            "STL": -0.17,
-            "BLK": -0.98,
-            "PTS": 1.03
+            "STL": 0.04,
+            "BLK": -0.99,
+            "PTS": 1.02
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Dejounte Murray",
-          "zTotal": 0.66,
+          "zTotal": 0.69,
           "cats": {
             "FG%": -0.53,
             "FT%": 1.42,
-            "3PM": -0.84,
-            "REB": -0.37,
-            "AST": 0.38,
-            "STL": 1.17,
+            "3PM": -0.83,
+            "REB": -0.36,
+            "AST": 0.39,
+            "STL": 1.18,
             "BLK": -0.14,
-            "PTS": -0.44
+            "PTS": -0.43
           },
           "injury_status": "OUT"
         },
         {
+          "name": "Darius Garland",
+          "zTotal": 0.65,
+          "cats": {
+            "FG%": -0.14,
+            "FT%": 0.86,
+            "3PM": 0.75,
+            "REB": -1.35,
+            "AST": 1.54,
+            "STL": -0.87,
+            "BLK": -0.8,
+            "PTS": 0.65
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
           "name": "Jaylen Brown",
-          "zTotal": 0.63,
+          "zTotal": 0.64,
           "cats": {
             "FG%": 0.22,
-            "FT%": -0.79,
+            "FT%": -0.78,
             "3PM": 0.04,
             "REB": 0.22,
-            "AST": -0.12,
+            "AST": -0.11,
             "STL": 0.5,
             "BLK": -0.38,
             "PTS": 0.94
@@ -9508,29 +9507,14 @@
           "injury_status": "OUT"
         },
         {
-          "name": "Darius Garland",
-          "zTotal": 0.63,
-          "cats": {
-            "FG%": -0.14,
-            "FT%": 0.86,
-            "3PM": 0.75,
-            "REB": -1.35,
-            "AST": 1.53,
-            "STL": -0.87,
-            "BLK": -0.81,
-            "PTS": 0.65
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
           "name": "Damian Lillard",
-          "zTotal": 0.2,
+          "zTotal": 0.21,
           "cats": {
             "FG%": -1.05,
             "FT%": 1.23,
             "3PM": 1.42,
             "REB": -0.93,
-            "AST": 0.27,
+            "AST": 0.28,
             "STL": -0.68,
             "BLK": -0.93,
             "PTS": 0.86
@@ -9539,12 +9523,12 @@
         },
         {
           "name": "Miles Bridges",
-          "zTotal": 0.09,
+          "zTotal": 0.11,
           "cats": {
             "FG%": 0.04,
             "FT%": 0.34,
             "3PM": -0.08,
-            "REB": 0.64,
+            "REB": 0.65,
             "AST": -0.29,
             "STL": -0.06,
             "BLK": -0.16,
@@ -9554,14 +9538,14 @@
         },
         {
           "name": "Ace Bailey",
-          "zTotal": -0.13,
+          "zTotal": -0.12,
           "cats": {
             "FG%": -0.11,
             "FT%": 0.05,
             "3PM": -0.05,
             "REB": 0.22,
             "AST": -0.82,
-            "STL": 0.12,
+            "STL": 0.13,
             "BLK": 0.76,
             "PTS": -0.3
           },
@@ -9569,22 +9553,22 @@
         },
         {
           "name": "Fred VanVleet",
-          "zTotal": -0.78,
+          "zTotal": -0.75,
           "cats": {
             "FG%": -0.59,
             "FT%": -0.57,
             "3PM": 0.99,
-            "REB": -1.11,
-            "AST": 1.08,
+            "REB": -1.1,
+            "AST": 1.1,
             "STL": 0.29,
             "BLK": -0.41,
-            "PTS": -0.47
+            "PTS": -0.46
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Derrick Jones Jr.",
-          "zTotal": -2.63,
+          "zTotal": -2.62,
           "cats": {
             "FG%": 0.8,
             "FT%": -1.42,
@@ -9593,43 +9577,43 @@
             "AST": -1.27,
             "STL": 0.26,
             "BLK": 0.47,
-            "PTS": -0.87
+            "PTS": -0.86
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Ryan Rollins",
-          "zTotal": -2.71,
+          "zTotal": -2.68,
           "cats": {
             "FG%": -1.08,
             "FT%": -0.57,
             "3PM": 0.15,
             "REB": -0.39,
-            "AST": 0.32,
+            "AST": 0.33,
             "STL": 0.24,
             "BLK": -0.62,
-            "PTS": -0.77
+            "PTS": -0.76
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Bones Hyland",
-          "zTotal": -2.73,
+          "zTotal": -2.71,
           "cats": {
             "FG%": -0.06,
             "FT%": 0.16,
             "3PM": 0.59,
-            "REB": -1.46,
+            "REB": -1.45,
             "AST": -0.19,
             "STL": -0.43,
             "BLK": -0.59,
-            "PTS": -0.75
+            "PTS": -0.74
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Brice Sensabaugh",
-          "zTotal": -3.45,
+          "zTotal": -3.43,
           "cats": {
             "FG%": -0.03,
             "FT%": 0.46,
@@ -9637,8 +9621,8 @@
             "REB": -0.83,
             "AST": -0.92,
             "STL": -0.89,
-            "BLK": -0.68,
-            "PTS": -0.8
+            "BLK": -0.67,
+            "PTS": -0.79
           },
           "injury_status": "ACTIVE"
         }
@@ -9651,16 +9635,16 @@
       "players": [
         {
           "name": "Luka Doncic",
-          "zTotal": 11.34,
+          "zTotal": 11.35,
           "cats": {
-            "FG%": -0.25,
+            "FG%": -0.24,
             "FT%": 0.76,
-            "3PM": 2.91,
+            "3PM": 2.9,
             "REB": 0.53,
-            "AST": 2.09,
+            "AST": 2.11,
             "STL": 1.95,
             "BLK": -0.11,
-            "PTS": 3.46
+            "PTS": 3.45
           },
           "injury_status": "ACTIVE"
         },
@@ -9671,23 +9655,23 @@
             "FG%": 0.1,
             "FT%": -0.41,
             "3PM": 2.83,
-            "REB": -0.29,
-            "AST": -0.09,
+            "REB": -0.28,
+            "AST": -0.08,
             "STL": 2.16,
             "BLK": 0.25,
-            "PTS": 3.01
+            "PTS": 3.0
           },
           "injury_status": "OUT"
         },
         {
           "name": "Cameron Boozer",
-          "zTotal": 2.7,
+          "zTotal": 2.73,
           "cats": {
-            "FG%": -0.72,
-            "FT%": 1.11,
+            "FG%": -0.71,
+            "FT%": 1.1,
             "3PM": 0.1,
-            "REB": 1.51,
-            "AST": 0.82,
+            "REB": 1.52,
+            "AST": 0.83,
             "STL": -0.48,
             "BLK": 0.25,
             "PTS": 0.11
@@ -9696,12 +9680,12 @@
         },
         {
           "name": "Joel Embiid",
-          "zTotal": 2.25,
+          "zTotal": 2.27,
           "cats": {
             "FG%": -0.95,
             "FT%": 0.84,
             "3PM": -1.2,
-            "REB": 1.46,
+            "REB": 1.47,
             "AST": 0.49,
             "STL": -0.06,
             "BLK": 0.99,
@@ -9711,27 +9695,27 @@
         },
         {
           "name": "Donovan Clingan",
-          "zTotal": 1.23,
+          "zTotal": 1.25,
           "cats": {
             "FG%": 1.18,
             "FT%": -2.15,
             "3PM": -0.77,
             "REB": 2.34,
-            "AST": -0.8,
-            "STL": -1.03,
-            "BLK": 3.22,
+            "AST": -0.79,
+            "STL": -1.02,
+            "BLK": 3.21,
             "PTS": -0.76
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Wendell Carter Jr.",
-          "zTotal": -0.25,
+          "zTotal": -0.24,
           "cats": {
-            "FG%": 1.12,
+            "FG%": 1.11,
             "FT%": -0.59,
             "3PM": -0.77,
-            "REB": 1.32,
+            "REB": 1.33,
             "AST": -1.03,
             "STL": -0.06,
             "BLK": 0.37,
@@ -9741,67 +9725,67 @@
         },
         {
           "name": "Devin Vassell",
-          "zTotal": -0.27,
+          "zTotal": -0.25,
           "cats": {
             "FG%": -0.89,
-            "FT%": 1.09,
+            "FT%": 1.08,
             "3PM": 0.06,
-            "REB": -0.67,
-            "AST": -0.32,
-            "STL": 1.45,
-            "BLK": -0.26,
+            "REB": -0.66,
+            "AST": -0.31,
+            "STL": 1.46,
+            "BLK": -0.25,
             "PTS": -0.74
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Naz Reid",
-          "zTotal": -1.02,
+          "zTotal": -0.81,
           "cats": {
-            "FG%": -1.19,
-            "FT%": -0.64,
-            "3PM": 0.6,
-            "REB": 0.99,
-            "AST": -0.64,
-            "STL": -0.28,
-            "BLK": -0.15,
-            "PTS": 0.29
+            "FG%": -1.13,
+            "FT%": -0.65,
+            "3PM": 0.63,
+            "REB": 1.06,
+            "AST": -0.67,
+            "STL": -0.27,
+            "BLK": -0.11,
+            "PTS": 0.33
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Kris Dunn",
-          "zTotal": -1.43,
+          "zTotal": -1.4,
           "cats": {
             "FG%": -0.02,
             "FT%": 0.53,
             "3PM": -1.09,
-            "REB": -0.52,
-            "AST": 0.07,
+            "REB": -0.51,
+            "AST": 0.08,
             "STL": 1.56,
             "BLK": -0.35,
-            "PTS": -1.6
+            "PTS": -1.59
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "P.J. Washington",
-          "zTotal": -1.86,
+          "zTotal": -1.84,
           "cats": {
             "FG%": -0.52,
             "FT%": -0.55,
             "3PM": 0.55,
-            "REB": 0.5,
+            "REB": 0.51,
             "AST": -1.22,
-            "STL": -0.73,
+            "STL": -0.72,
             "BLK": 0.45,
-            "PTS": -0.35
+            "PTS": -0.34
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Toumani Camara",
-          "zTotal": -2.19,
+          "zTotal": -2.18,
           "cats": {
             "FG%": -0.44,
             "FT%": -0.09,
@@ -9810,67 +9794,67 @@
             "AST": -1.1,
             "STL": -0.16,
             "BLK": -0.12,
-            "PTS": -0.64
+            "PTS": -0.63
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Isaiah Stewart",
-          "zTotal": -3.55,
+          "zTotal": -3.54,
           "cats": {
             "FG%": 0.85,
             "FT%": 0.76,
             "3PM": -0.89,
             "REB": -0.59,
             "AST": -1.45,
-            "STL": -2.04,
+            "STL": -2.03,
             "BLK": 0.76,
-            "PTS": -0.94
+            "PTS": -0.93
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Aaron Gordon",
-          "zTotal": -4.33,
+          "zTotal": -4.31,
           "cats": {
             "FG%": -0.57,
             "FT%": -0.37,
             "3PM": -0.77,
-            "REB": -0.23,
-            "AST": -0.72,
-            "STL": -0.62,
+            "REB": -0.22,
+            "AST": -0.71,
+            "STL": -0.61,
             "BLK": -0.15,
-            "PTS": -0.91
+            "PTS": -0.9
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Andrew Wiggins",
-          "zTotal": -4.45,
+          "zTotal": -4.34,
           "cats": {
-            "FG%": -0.62,
-            "FT%": 0.66,
-            "3PM": -0.53,
-            "REB": -1.1,
-            "AST": -1.08,
-            "STL": -0.91,
-            "BLK": 0.37,
-            "PTS": -1.25
+            "FG%": -0.68,
+            "FT%": 0.75,
+            "3PM": -0.49,
+            "REB": -1.05,
+            "AST": -1.07,
+            "STL": -0.87,
+            "BLK": 0.3,
+            "PTS": -1.23
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Kyle Kuzma",
-          "zTotal": -5.03,
+          "zTotal": -5.01,
           "cats": {
             "FG%": -0.28,
             "FT%": -2.56,
             "3PM": 0.11,
             "REB": -0.15,
             "AST": -0.68,
-            "STL": -0.67,
-            "BLK": -0.26,
-            "PTS": -0.54
+            "STL": -0.66,
+            "BLK": -0.25,
+            "PTS": -0.53
           },
           "injury_status": "ACTIVE"
         }
@@ -9883,43 +9867,43 @@
       "players": [
         {
           "name": "Jamal Murray",
-          "zTotal": 6.28,
+          "zTotal": 6.29,
           "cats": {
             "FG%": 0.42,
             "FT%": 1.07,
             "3PM": 1.46,
             "REB": -0.37,
-            "AST": 0.79,
+            "AST": 0.8,
             "STL": 0.5,
             "BLK": 0.65,
-            "PTS": 1.76
+            "PTS": 1.75
+          },
+          "injury_status": "DAY_TO_DAY"
+        },
+        {
+          "name": "Stephen Curry",
+          "zTotal": 5.13,
+          "cats": {
+            "FG%": 0.61,
+            "FT%": 1.94,
+            "3PM": 2.87,
+            "REB": -0.85,
+            "AST": 0.03,
+            "STL": -0.46,
+            "BLK": -1.08,
+            "PTS": 2.07
           },
           "injury_status": "ACTIVE"
         },
         {
-          "name": "Stephen Curry",
-          "zTotal": 5.14,
-          "cats": {
-            "FG%": 0.35,
-            "FT%": 2.06,
-            "3PM": 2.63,
-            "REB": -0.72,
-            "AST": 0.11,
-            "STL": -0.28,
-            "BLK": -1.06,
-            "PTS": 2.06
-          },
-          "injury_status": "OUT"
-        },
-        {
           "name": "Alperen Sengun",
-          "zTotal": 4.18,
+          "zTotal": 4.2,
           "cats": {
             "FG%": 1.1,
             "FT%": -0.67,
             "3PM": -0.72,
             "REB": 1.46,
-            "AST": 1.76,
+            "AST": 1.78,
             "STL": -0.38,
             "BLK": 0.47,
             "PTS": 1.17
@@ -9928,13 +9912,13 @@
         },
         {
           "name": "Jalen Johnson",
-          "zTotal": 2.54,
+          "zTotal": 2.57,
           "cats": {
             "FG%": 0.11,
             "FT%": -0.05,
             "3PM": -0.78,
             "REB": 1.59,
-            "AST": 1.43,
+            "AST": 1.44,
             "STL": -0.41,
             "BLK": -0.2,
             "PTS": 0.85
@@ -9943,43 +9927,28 @@
         },
         {
           "name": "Walker Kessler",
-          "zTotal": 2.26,
+          "zTotal": 2.28,
           "cats": {
             "FG%": 2.29,
             "FT%": -2.06,
             "3PM": -1.69,
-            "REB": 2.3,
-            "AST": -0.89,
+            "REB": 2.31,
+            "AST": -0.88,
             "STL": 0.04,
-            "BLK": 2.78,
+            "BLK": 2.77,
             "PTS": -0.51
           },
           "injury_status": "ACTIVE"
         },
         {
-          "name": "Moussa Diabate",
-          "zTotal": 1.75,
-          "cats": {
-            "FG%": 2.19,
-            "FT%": -0.09,
-            "3PM": -1.74,
-            "REB": 2.03,
-            "AST": -0.66,
-            "STL": 0.46,
-            "BLK": 0.64,
-            "PTS": -1.08
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
           "name": "Kyshawn George",
-          "zTotal": 1.7,
+          "zTotal": 1.71,
           "cats": {
             "FG%": 0.05,
             "FT%": 0.01,
             "3PM": 0.91,
             "REB": -0.36,
-            "AST": 0.42,
+            "AST": 0.43,
             "STL": -0.64,
             "BLK": 0.93,
             "PTS": 0.38
@@ -9987,14 +9956,29 @@
           "injury_status": "ACTIVE"
         },
         {
+          "name": "Moussa Diabate",
+          "zTotal": 1.62,
+          "cats": {
+            "FG%": 2.1,
+            "FT%": -0.26,
+            "3PM": -1.74,
+            "REB": 1.98,
+            "AST": -0.67,
+            "STL": 0.56,
+            "BLK": 0.64,
+            "PTS": -1.0
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
           "name": "Trae Young",
-          "zTotal": 1.3,
+          "zTotal": 1.33,
           "cats": {
             "FG%": -1.05,
             "FT%": 0.63,
             "3PM": 0.6,
-            "REB": -1.18,
-            "AST": 2.64,
+            "REB": -1.17,
+            "AST": 2.67,
             "STL": 0.52,
             "BLK": -1.09,
             "PTS": 0.22
@@ -10003,22 +9987,22 @@
         },
         {
           "name": "Brandon Ingram",
-          "zTotal": 1.26,
+          "zTotal": 1.28,
           "cats": {
-            "FG%": -1.04,
+            "FG%": -1.03,
             "FT%": 0.59,
             "3PM": -0.38,
-            "REB": 0.08,
+            "REB": 0.09,
             "AST": 0.5,
             "STL": 0.68,
             "BLK": 0.42,
-            "PTS": 0.41
+            "PTS": 0.42
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Christian Braun",
-          "zTotal": 0.86,
+          "zTotal": 0.88,
           "cats": {
             "FG%": 0.38,
             "FT%": 0.66,
@@ -10033,76 +10017,76 @@
         },
         {
           "name": "Myles Turner",
-          "zTotal": 0.25,
+          "zTotal": 0.27,
           "cats": {
             "FG%": -1.01,
             "FT%": 0.97,
-            "3PM": -0.3,
+            "3PM": -0.29,
             "REB": 0.37,
-            "AST": -0.58,
+            "AST": -0.57,
             "STL": -1.11,
-            "BLK": 3.31,
-            "PTS": -1.4
+            "BLK": 3.3,
+            "PTS": -1.39
           },
           "injury_status": "OUT"
         },
         {
           "name": "Grayson Allen",
-          "zTotal": -0.2,
+          "zTotal": -0.23,
           "cats": {
-            "FG%": -0.33,
-            "FT%": 1.53,
-            "3PM": 1.5,
-            "REB": -0.87,
-            "AST": -0.25,
-            "STL": -0.75,
-            "BLK": -0.76,
-            "PTS": -0.26
+            "FG%": -0.37,
+            "FT%": 1.39,
+            "3PM": 1.43,
+            "REB": -0.88,
+            "AST": -0.28,
+            "STL": -0.45,
+            "BLK": -0.79,
+            "PTS": -0.28
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Coby White",
-          "zTotal": -1.11,
+          "zTotal": -1.24,
           "cats": {
-            "FG%": -0.74,
+            "FG%": -0.77,
             "FT%": 1.15,
-            "3PM": 0.53,
-            "REB": -1.16,
-            "AST": 0.08,
-            "STL": -0.74,
-            "BLK": -0.49,
-            "PTS": 0.25
+            "3PM": 0.65,
+            "REB": -1.17,
+            "AST": 0.03,
+            "STL": -0.85,
+            "BLK": -0.54,
+            "PTS": 0.26
           },
-          "injury_status": "DAY_TO_DAY"
+          "injury_status": "ACTIVE"
         },
         {
           "name": "Jusuf Nurkic",
-          "zTotal": -1.46,
+          "zTotal": -1.42,
           "cats": {
-            "FG%": 0.35,
-            "FT%": -0.79,
-            "3PM": -0.93,
+            "FG%": 0.34,
+            "FT%": -0.78,
+            "3PM": -0.92,
             "REB": 0.87,
-            "AST": 2.37,
+            "AST": 2.39,
             "STL": -0.5,
-            "BLK": -1.27,
-            "PTS": -1.56
+            "BLK": -1.26,
+            "PTS": -1.55
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Scoot Henderson",
-          "zTotal": -5.94,
+          "zTotal": -5.92,
           "cats": {
-            "FG%": -1.17,
+            "FG%": -1.16,
             "FT%": -0.03,
-            "3PM": -0.33,
+            "3PM": -0.32,
             "REB": -1.14,
             "AST": -0.86,
-            "STL": -1.03,
+            "STL": -1.02,
             "BLK": -0.65,
-            "PTS": -0.74
+            "PTS": -0.73
           },
           "injury_status": "ACTIVE"
         }
@@ -10115,9 +10099,9 @@
       "players": [
         {
           "name": "Paul George",
-          "zTotal": 3.06,
+          "zTotal": 3.07,
           "cats": {
-            "FG%": -0.36,
+            "FG%": -0.35,
             "FT%": 0.15,
             "3PM": 1.36,
             "REB": -0.08,
@@ -10130,59 +10114,59 @@
         },
         {
           "name": "Stephon Castle",
-          "zTotal": 1.79,
+          "zTotal": 1.81,
           "cats": {
-            "FG%": -0.4,
+            "FG%": -0.39,
             "FT%": 0.05,
             "3PM": 0.82,
             "REB": 0.06,
-            "AST": 1.42,
+            "AST": 1.44,
             "STL": 0.04,
             "BLK": -0.47,
-            "PTS": 0.26
+            "PTS": 0.27
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Jalen Brunson",
-          "zTotal": 1.32,
+          "zTotal": 1.34,
           "cats": {
             "FG%": -0.51,
             "FT%": 0.22,
-            "3PM": 0.96,
+            "3PM": 0.95,
             "REB": -0.96,
-            "AST": 1.19,
+            "AST": 1.2,
             "STL": -0.54,
             "BLK": -0.74,
-            "PTS": 1.72
+            "PTS": 1.71
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Zach LaVine",
-          "zTotal": 0.99,
+          "zTotal": 1.0,
           "cats": {
             "FG%": 0.29,
             "FT%": 0.56,
             "3PM": 0.93,
             "REB": -0.69,
-            "AST": -0.53,
+            "AST": -0.52,
             "STL": -0.06,
-            "BLK": -0.26,
+            "BLK": -0.25,
             "PTS": 0.76
           },
           "injury_status": "OUT"
         },
         {
           "name": "OG Anunoby",
-          "zTotal": 0.95,
+          "zTotal": 0.97,
           "cats": {
             "FG%": -0.92,
             "FT%": 0.84,
             "3PM": 0.18,
             "REB": 0.02,
-            "AST": -0.76,
-            "STL": 0.8,
+            "AST": -0.75,
+            "STL": 0.81,
             "BLK": 0.76,
             "PTS": 0.04
           },
@@ -10190,12 +10174,12 @@
         },
         {
           "name": "Lauri Markkanen",
-          "zTotal": 0.58,
+          "zTotal": 0.59,
           "cats": {
             "FG%": -1.07,
-            "FT%": 0.57,
+            "FT%": 0.56,
             "3PM": 1.94,
-            "REB": 0.52,
+            "REB": 0.53,
             "AST": -0.84,
             "STL": -0.89,
             "BLK": -0.0,
@@ -10204,45 +10188,45 @@
           "injury_status": "OUT"
         },
         {
-          "name": "Immanuel Quickley",
-          "zTotal": 0.39,
-          "cats": {
-            "FG%": -0.62,
-            "FT%": 0.18,
-            "3PM": 1.03,
-            "REB": -0.73,
-            "AST": 1.69,
-            "STL": -0.31,
-            "BLK": -1.15,
-            "PTS": 0.31
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
           "name": "Darryn Peterson",
-          "zTotal": 0.14,
+          "zTotal": 0.16,
           "cats": {
             "FG%": -0.67,
             "FT%": 0.05,
             "3PM": 0.08,
-            "REB": -0.51,
-            "AST": 0.14,
+            "REB": -0.5,
+            "AST": 0.15,
             "STL": 0.31,
             "BLK": 0.59,
-            "PTS": 0.15
+            "PTS": 0.16
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
+          "name": "Immanuel Quickley",
+          "zTotal": -0.05,
+          "cats": {
+            "FG%": -0.75,
+            "FT%": 0.18,
+            "3PM": 0.88,
+            "REB": -0.72,
+            "AST": 1.76,
+            "STL": -0.41,
+            "BLK": -1.16,
+            "PTS": 0.17
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Ja Morant",
-          "zTotal": -0.55,
+          "zTotal": -0.53,
           "cats": {
             "FG%": 0.01,
             "FT%": 0.89,
             "3PM": 0.17,
             "REB": -1.15,
-            "AST": 0.66,
-            "STL": -0.62,
+            "AST": 0.67,
+            "STL": -0.61,
             "BLK": -0.76,
             "PTS": 0.25
           },
@@ -10250,106 +10234,106 @@
         },
         {
           "name": "Daniss Jenkins",
-          "zTotal": -0.58,
+          "zTotal": -0.56,
           "cats": {
             "FG%": -0.53,
             "FT%": 1.38,
             "3PM": 0.34,
-            "REB": -0.76,
-            "AST": 0.34,
+            "REB": -0.75,
+            "AST": 0.35,
             "STL": 0.04,
             "BLK": -1.08,
-            "PTS": -0.31
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
-          "name": "Saddiq Bey",
-          "zTotal": -2.14,
-          "cats": {
-            "FG%": -0.87,
-            "FT%": 0.63,
-            "3PM": 0.38,
-            "REB": -0.36,
-            "AST": -0.54,
-            "STL": -0.54,
-            "BLK": -0.74,
-            "PTS": -0.1
+            "PTS": -0.3
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Kelly Oubre Jr.",
-          "zTotal": -2.36,
+          "zTotal": -2.48,
           "cats": {
             "FG%": 0.38,
-            "FT%": 0.07,
-            "3PM": -0.42,
-            "REB": -0.82,
+            "FT%": -0.06,
+            "3PM": -0.29,
+            "REB": -0.78,
             "AST": -1.29,
-            "STL": -0.28,
-            "BLK": 0.55,
-            "PTS": -0.56
+            "STL": -0.38,
+            "BLK": 0.47,
+            "PTS": -0.52
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
+          "name": "Saddiq Bey",
+          "zTotal": -2.52,
+          "cats": {
+            "FG%": -0.9,
+            "FT%": 0.54,
+            "3PM": 0.33,
+            "REB": -0.4,
+            "AST": -0.54,
+            "STL": -0.61,
+            "BLK": -0.76,
+            "PTS": -0.18
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Alex Sarr",
-          "zTotal": -2.69,
+          "zTotal": -2.67,
           "cats": {
             "FG%": 0.5,
-            "FT%": -1.2,
+            "FT%": -1.19,
             "3PM": -0.58,
             "REB": 0.33,
             "AST": -1.09,
-            "STL": -0.57,
+            "STL": -0.56,
             "BLK": 0.94,
-            "PTS": -1.02
+            "PTS": -1.01
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Ivica Zubac",
-          "zTotal": -3.84,
+          "zTotal": -3.09,
           "cats": {
-            "FG%": 0.88,
-            "FT%": -0.63,
+            "FG%": 1.09,
+            "FT%": -0.32,
             "3PM": -1.74,
-            "REB": 1.72,
-            "AST": -0.9,
-            "STL": -2.15,
-            "BLK": -0.08,
-            "PTS": -0.94
+            "REB": 1.78,
+            "AST": -0.84,
+            "STL": -2.16,
+            "BLK": -0.03,
+            "PTS": -0.88
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Naji Marshall",
-          "zTotal": -4.28,
+          "zTotal": -4.25,
           "cats": {
-            "FG%": -0.54,
+            "FG%": -0.53,
             "FT%": -0.67,
             "3PM": -0.83,
             "REB": -1.19,
             "AST": -0.18,
             "STL": 1.23,
             "BLK": -1.05,
-            "PTS": -1.04
+            "PTS": -1.03
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Kon Knueppel",
-          "zTotal": -15.46,
+          "zTotal": -15.43,
           "cats": {
-            "FG%": -6.06,
-            "FT%": 2.2,
+            "FG%": -6.04,
+            "FT%": 2.19,
             "3PM": -1.74,
-            "REB": -2.22,
-            "AST": -1.84,
+            "REB": -2.21,
+            "AST": -1.85,
             "STL": -2.28,
-            "BLK": -1.27,
-            "PTS": -2.25
+            "BLK": -1.26,
+            "PTS": -2.24
           },
           "injury_status": "OUT"
         }
@@ -10362,13 +10346,13 @@
       "players": [
         {
           "name": "Cooper Flagg",
-          "zTotal": 7.35,
+          "zTotal": 7.37,
           "cats": {
             "FG%": 0.01,
             "FT%": 0.81,
             "3PM": -0.14,
-            "REB": 0.41,
-            "AST": 1.62,
+            "REB": 0.42,
+            "AST": 1.63,
             "STL": 2.37,
             "BLK": 0.66,
             "PTS": 1.61
@@ -10377,37 +10361,37 @@
         },
         {
           "name": "Scottie Barnes",
-          "zTotal": 5.11,
+          "zTotal": 5.06,
           "cats": {
-            "FG%": 0.42,
-            "FT%": -0.53,
+            "FG%": 0.56,
+            "FT%": -0.61,
             "3PM": -0.59,
-            "REB": 0.46,
-            "AST": 0.76,
-            "STL": 1.42,
-            "BLK": 1.16,
-            "PTS": 2.0
+            "REB": 0.43,
+            "AST": 0.77,
+            "STL": 1.33,
+            "BLK": 1.01,
+            "PTS": 2.18
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Ty Jerome",
-          "zTotal": 1.61,
+          "zTotal": 1.63,
           "cats": {
             "FG%": -0.23,
             "FT%": 1.22,
             "3PM": 0.61,
-            "REB": -0.83,
-            "AST": 0.58,
+            "REB": -0.82,
+            "AST": 0.59,
             "STL": 0.06,
             "BLK": -0.84,
             "PTS": 1.03
           },
-          "injury_status": "ACTIVE"
+          "injury_status": "DAY_TO_DAY"
         },
         {
           "name": "Caleb Wilson",
-          "zTotal": 1.5,
+          "zTotal": 1.52,
           "cats": {
             "FG%": -0.68,
             "FT%": -0.6,
@@ -10422,40 +10406,25 @@
         },
         {
           "name": "Yaxel Lendeborg",
-          "zTotal": 1.41,
+          "zTotal": 0.71,
           "cats": {
-            "FG%": -0.2,
-            "FT%": -0.41,
-            "3PM": 0.24,
-            "REB": 0.8,
-            "AST": -0.05,
-            "STL": 0.15,
-            "BLK": 0.27,
-            "PTS": 0.6
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
-          "name": "Jalen Smith",
-          "zTotal": 0.93,
-          "cats": {
-            "FG%": 0.88,
-            "FT%": -0.32,
-            "3PM": 0.58,
-            "REB": 0.85,
-            "AST": -0.62,
-            "STL": -0.8,
-            "BLK": 0.64,
-            "PTS": -0.27
+            "FG%": -0.29,
+            "FT%": -0.54,
+            "3PM": 0.15,
+            "REB": 0.78,
+            "AST": -0.08,
+            "STL": 0.04,
+            "BLK": 0.2,
+            "PTS": 0.45
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Jalen Duren",
-          "zTotal": 0.61,
+          "zTotal": 0.62,
           "cats": {
-            "FG%": 1.48,
-            "FT%": 0.71,
+            "FG%": 1.47,
+            "FT%": 0.7,
             "3PM": -1.74,
             "REB": 0.83,
             "AST": -0.84,
@@ -10466,14 +10435,29 @@
           "injury_status": "OUT"
         },
         {
+          "name": "Jalen Smith",
+          "zTotal": 0.32,
+          "cats": {
+            "FG%": 0.65,
+            "FT%": -0.32,
+            "3PM": 0.45,
+            "REB": 0.8,
+            "AST": -0.65,
+            "STL": -0.88,
+            "BLK": 0.65,
+            "PTS": -0.38
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
           "name": "Isaiah Joe",
-          "zTotal": -0.25,
+          "zTotal": -0.24,
           "cats": {
             "FG%": -0.2,
             "FT%": 0.51,
             "3PM": 1.39,
-            "REB": -1.34,
-            "AST": -0.76,
+            "REB": -1.33,
+            "AST": -0.75,
             "STL": 1.05,
             "BLK": -0.76,
             "PTS": -0.15
@@ -10482,67 +10466,67 @@
         },
         {
           "name": "Alex Caruso",
-          "zTotal": -0.66,
+          "zTotal": -0.64,
           "cats": {
             "FG%": 0.41,
-            "FT%": 0.71,
+            "FT%": 0.7,
             "3PM": -0.01,
             "REB": -0.83,
-            "AST": -0.4,
+            "AST": -0.39,
             "STL": 0.59,
             "BLK": 0.04,
-            "PTS": -1.17
+            "PTS": -1.16
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Dominick Barlow",
-          "zTotal": -1.33,
+          "zTotal": -1.32,
           "cats": {
-            "FG%": 2.48,
+            "FG%": 2.47,
             "FT%": -1.28,
             "3PM": -1.57,
             "REB": 0.22,
             "AST": -1.59,
             "STL": -0.06,
             "BLK": 1.43,
-            "PTS": -0.95
+            "PTS": -0.94
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Jaren Jackson Jr.",
-          "zTotal": -1.86,
+          "zTotal": -1.84,
           "cats": {
-            "FG%": 0.35,
+            "FG%": 0.34,
             "FT%": -0.29,
             "3PM": -0.47,
-            "REB": -0.19,
+            "REB": -0.18,
             "AST": -0.84,
-            "STL": -1.73,
+            "STL": -1.72,
             "BLK": 1.26,
-            "PTS": 0.05
+            "PTS": 0.06
           },
           "injury_status": "OUT"
         },
         {
           "name": "Payton Pritchard",
-          "zTotal": -2.41,
+          "zTotal": -2.39,
           "cats": {
             "FG%": -0.73,
             "FT%": 0.77,
             "3PM": 0.6,
             "REB": -1.03,
-            "AST": 0.25,
+            "AST": 0.26,
             "STL": -0.83,
             "BLK": -1.0,
-            "PTS": -0.44
+            "PTS": -0.43
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Collin Gillespie",
-          "zTotal": -2.73,
+          "zTotal": -2.7,
           "cats": {
             "FG%": -0.68,
             "FT%": -0.53,
@@ -10551,48 +10535,48 @@
             "AST": 0.05,
             "STL": 0.85,
             "BLK": -1.08,
-            "PTS": -0.98
+            "PTS": -0.97
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Tre Jones",
-          "zTotal": -3.18,
+          "zTotal": -3.02,
           "cats": {
-            "FG%": 0.1,
-            "FT%": 0.65,
-            "3PM": -1.45,
-            "REB": -1.25,
-            "AST": 0.35,
-            "STL": -0.06,
-            "BLK": -0.78,
-            "PTS": -0.73
+            "FG%": -0.02,
+            "FT%": 0.69,
+            "3PM": -1.46,
+            "REB": -1.2,
+            "AST": 0.38,
+            "STL": 0.14,
+            "BLK": -0.8,
+            "PTS": -0.74
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Khaman Maluach",
-          "zTotal": -3.37,
+          "zTotal": -3.35,
           "cats": {
             "FG%": 2.08,
             "FT%": -0.25,
-            "3PM": -1.65,
+            "3PM": -1.64,
             "REB": 0.26,
             "AST": -1.41,
-            "STL": -1.58,
+            "STL": -1.57,
             "BLK": 0.57,
-            "PTS": -1.4
+            "PTS": -1.39
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "De'Andre Hunter",
-          "zTotal": -3.73,
+          "zTotal": -3.71,
           "cats": {
             "FG%": -0.5,
             "FT%": -0.45,
             "3PM": 0.24,
-            "REB": -0.33,
+            "REB": -0.32,
             "AST": -0.74,
             "STL": -0.84,
             "BLK": -0.86,
@@ -10609,13 +10593,13 @@
       "players": [
         {
           "name": "Cade Cunningham",
-          "zTotal": 5.34,
+          "zTotal": 5.37,
           "cats": {
             "FG%": -0.07,
             "FT%": 0.42,
-            "3PM": 0.23,
+            "3PM": 0.22,
             "REB": -0.16,
-            "AST": 2.33,
+            "AST": 2.35,
             "STL": 0.68,
             "BLK": 0.49,
             "PTS": 1.43
@@ -10624,37 +10608,37 @@
         },
         {
           "name": "Cedric Coward",
-          "zTotal": 1.99,
+          "zTotal": 2.0,
           "cats": {
             "FG%": -0.11,
             "FT%": 0.4,
             "3PM": 0.56,
-            "REB": 1.03,
+            "REB": 1.04,
             "AST": -0.23,
             "STL": 0.71,
             "BLK": -0.3,
-            "PTS": -0.07
+            "PTS": -0.06
           },
-          "injury_status": "ACTIVE"
+          "injury_status": "DAY_TO_DAY"
         },
         {
           "name": "Trey Murphy III",
-          "zTotal": 1.29,
+          "zTotal": 1.42,
           "cats": {
-            "FG%": -0.17,
-            "FT%": 0.87,
-            "3PM": 0.73,
-            "REB": -0.22,
-            "AST": -0.38,
-            "STL": 1.05,
-            "BLK": -0.83,
-            "PTS": 0.23
+            "FG%": -0.22,
+            "FT%": 0.98,
+            "3PM": 0.63,
+            "REB": -0.29,
+            "AST": -0.4,
+            "STL": 1.27,
+            "BLK": -0.73,
+            "PTS": 0.17
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Nickeil Alexander-Walker",
-          "zTotal": 1.01,
+          "zTotal": 1.02,
           "cats": {
             "FG%": -0.86,
             "FT%": 1.15,
@@ -10669,29 +10653,29 @@
         },
         {
           "name": "Dyson Daniels",
-          "zTotal": 0.65,
+          "zTotal": 0.68,
           "cats": {
             "FG%": 0.41,
             "FT%": -2.86,
             "3PM": -1.32,
             "REB": 1.05,
-            "AST": 1.0,
+            "AST": 1.02,
             "STL": 3.98,
             "BLK": -0.53,
-            "PTS": -1.08
+            "PTS": -1.07
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Evan Mobley",
-          "zTotal": 0.33,
+          "zTotal": 0.34,
           "cats": {
-            "FG%": 1.05,
-            "FT%": -1.75,
+            "FG%": 1.04,
+            "FT%": -1.74,
             "3PM": 0.21,
-            "REB": 0.76,
-            "AST": -0.05,
-            "STL": -0.99,
+            "REB": 0.77,
+            "AST": -0.04,
+            "STL": -0.98,
             "BLK": 0.92,
             "PTS": 0.17
           },
@@ -10699,22 +10683,22 @@
         },
         {
           "name": "Jeremiah Fears",
-          "zTotal": -0.02,
+          "zTotal": -0.15,
           "cats": {
-            "FG%": -0.78,
+            "FG%": -0.81,
             "FT%": 0.16,
-            "3PM": -0.68,
-            "REB": -0.29,
-            "AST": 1.03,
-            "STL": 0.91,
-            "BLK": -0.39,
-            "PTS": 0.02
+            "3PM": -0.64,
+            "REB": -0.3,
+            "AST": 0.95,
+            "STL": 0.77,
+            "BLK": -0.25,
+            "PTS": -0.02
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Paul Reed",
-          "zTotal": -1.01,
+          "zTotal": -1.0,
           "cats": {
             "FG%": 1.16,
             "FT%": -0.93,
@@ -10723,58 +10707,43 @@
             "AST": -0.79,
             "STL": 0.68,
             "BLK": 0.47,
-            "PTS": -0.81
+            "PTS": -0.8
           },
           "injury_status": "DAY_TO_DAY"
         },
         {
           "name": "Klay Thompson",
-          "zTotal": -1.3,
+          "zTotal": -1.54,
           "cats": {
-            "FG%": -0.69,
-            "FT%": 1.04,
-            "3PM": 2.12,
-            "REB": -1.47,
-            "AST": -0.77,
-            "STL": -1.51,
-            "BLK": 0.15,
-            "PTS": -0.18
+            "FG%": -0.7,
+            "FT%": 1.03,
+            "3PM": 1.93,
+            "REB": -1.48,
+            "AST": -0.72,
+            "STL": -1.54,
+            "BLK": 0.18,
+            "PTS": -0.25
           },
-          "injury_status": "ACTIVE"
+          "injury_status": "DAY_TO_DAY"
         },
         {
           "name": "Derik Queen",
-          "zTotal": -1.32,
-          "cats": {
-            "FG%": 0.35,
-            "FT%": -0.25,
-            "3PM": -1.16,
-            "REB": 0.73,
-            "AST": -0.84,
-            "STL": -0.25,
-            "BLK": 0.76,
-            "PTS": -0.65
-          },
-          "injury_status": "ACTIVE"
-        },
-        {
-          "name": "Tristan da Silva",
-          "zTotal": -2.6,
+          "zTotal": -1.66,
           "cats": {
             "FG%": 0.25,
-            "FT%": -0.79,
-            "3PM": 1.95,
-            "REB": -0.66,
-            "AST": -1.08,
-            "STL": -1.35,
-            "BLK": -0.73,
-            "PTS": -0.2
+            "FT%": -0.2,
+            "3PM": -1.19,
+            "REB": 0.63,
+            "AST": -0.86,
+            "STL": -0.34,
+            "BLK": 0.76,
+            "PTS": -0.72
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Jalen Williams",
-          "zTotal": -2.62,
+          "zTotal": -2.59,
           "cats": {
             "FG%": -1.13,
             "FT%": 0.11,
@@ -10783,67 +10752,82 @@
             "AST": -0.17,
             "STL": -0.06,
             "BLK": 0.08,
-            "PTS": -0.4
+            "PTS": -0.39
           },
           "injury_status": "OUT"
         },
         {
+          "name": "Tristan da Silva",
+          "zTotal": -2.59,
+          "cats": {
+            "FG%": 0.25,
+            "FT%": -0.78,
+            "3PM": 1.95,
+            "REB": -0.65,
+            "AST": -1.08,
+            "STL": -1.34,
+            "BLK": -0.73,
+            "PTS": -0.2
+          },
+          "injury_status": "ACTIVE"
+        },
+        {
           "name": "Reed Sheppard",
-          "zTotal": -3.13,
+          "zTotal": -3.11,
           "cats": {
             "FG%": -0.68,
             "FT%": 0.59,
             "3PM": 0.5,
-            "REB": -1.51,
+            "REB": -1.5,
             "AST": -0.54,
-            "STL": 0.38,
+            "STL": 0.39,
             "BLK": -0.76,
-            "PTS": -1.11
+            "PTS": -1.1
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Meleek Thomas",
-          "zTotal": -3.35,
+          "zTotal": -3.33,
           "cats": {
             "FG%": 0.04,
             "FT%": -0.93,
             "3PM": 0.61,
             "REB": -1.17,
-            "AST": -0.95,
-            "STL": 0.52,
+            "AST": -0.94,
+            "STL": 0.53,
             "BLK": -0.84,
-            "PTS": -0.64
+            "PTS": -0.63
           },
           "injury_status": "DAY_TO_DAY"
         },
         {
           "name": "Josh Hart",
-          "zTotal": -3.85,
+          "zTotal": -3.81,
           "cats": {
-            "FG%": -1.38,
+            "FG%": -1.37,
             "FT%": -1.98,
-            "3PM": -0.22,
+            "3PM": -0.21,
             "REB": 0.56,
-            "AST": 0.44,
-            "STL": 0.8,
+            "AST": 0.45,
+            "STL": 0.81,
             "BLK": -0.7,
-            "PTS": -1.37
+            "PTS": -1.36
           },
           "injury_status": "ACTIVE"
         },
         {
           "name": "Kenrich Williams",
-          "zTotal": -6.07,
+          "zTotal": -6.05,
           "cats": {
             "FG%": -0.14,
             "FT%": -1.78,
             "3PM": -0.06,
-            "REB": -0.58,
+            "REB": -0.57,
             "AST": -1.12,
             "STL": -0.54,
             "BLK": -0.56,
-            "PTS": -1.29
+            "PTS": -1.28
           },
           "injury_status": "ACTIVE"
         }
@@ -10901,15 +10885,6 @@
     {
       "date": 1796452208452,
       "team": "Go Hog Wild",
-      "added": null,
-      "added_z": null,
-      "dropped": null,
-      "dropped_z": null,
-      "net_value": null
-    },
-    {
-      "date": 1796390088494,
-      "team": "Y'all Seen Chris's Team?",
       "added": null,
       "added_z": null,
       "dropped": null,
@@ -11033,56 +11008,56 @@
         "player": "Moussa Diabate",
         "team": "The ScrobKnobs",
         "auctionValue": 1,
-        "performanceRank": 43,
-        "valueDelta": 284.0,
-        "zTotal": 1.75
+        "performanceRank": 48,
+        "valueDelta": 279.0,
+        "zTotal": 1.62
       },
       {
         "player": "Kyshawn George",
         "team": "The ScrobKnobs",
         "auctionValue": 1,
-        "performanceRank": 46,
-        "valueDelta": 266.3,
-        "zTotal": 1.7
+        "performanceRank": 45,
+        "valueDelta": 267.3,
+        "zTotal": 1.71
       },
       {
         "player": "Jimmy Butler III",
         "team": "Joke  Squad",
         "auctionValue": 1,
-        "performanceRank": 44,
-        "valueDelta": 243.2,
-        "zTotal": 1.71
-      },
-      {
-        "player": "Yaxel Lendeborg",
-        "team": "Y'all Seen Chris's Team?",
-        "auctionValue": 1,
-        "performanceRank": 51,
-        "valueDelta": 238.3,
-        "zTotal": 1.41
+        "performanceRank": 43,
+        "valueDelta": 244.2,
+        "zTotal": 1.73
       },
       {
         "player": "Cam Spencer",
         "team": "Jehn's Bucket Bandits",
         "auctionValue": 1,
-        "performanceRank": 77,
-        "valueDelta": 229.0,
-        "zTotal": 0.57
+        "performanceRank": 75,
+        "valueDelta": 231.0,
+        "zTotal": 0.59
+      },
+      {
+        "player": "Yaxel Lendeborg",
+        "team": "Y'all Seen Chris's Team?",
+        "auctionValue": 1,
+        "performanceRank": 67,
+        "valueDelta": 222.3,
+        "zTotal": 0.71
       },
       {
         "player": "Darius Acuff Jr.",
         "team": "Go Hog Wild",
         "auctionValue": 2,
-        "performanceRank": 37,
-        "valueDelta": 220.8,
-        "zTotal": 2.03
+        "performanceRank": 36,
+        "valueDelta": 221.8,
+        "zTotal": 2.05
       },
       {
         "player": "Kevin Porter Jr.",
         "team": "Guard Squad ",
         "auctionValue": 1,
-        "performanceRank": 92,
-        "valueDelta": 207.8,
+        "performanceRank": 91,
+        "valueDelta": 208.8,
         "zTotal": 0.0
       },
       {
@@ -11091,87 +11066,87 @@
         "auctionValue": 3,
         "performanceRank": 50,
         "valueDelta": 193.2,
-        "zTotal": 1.42
-      },
-      {
-        "player": "Cedric Coward",
-        "team": "Yall seen Josh's Team? \ud83d\udc40",
-        "auctionValue": 4,
-        "performanceRank": 39,
-        "valueDelta": 185.3,
-        "zTotal": 1.99
+        "zTotal": 1.43
       },
       {
         "player": "Scotty Pippen Jr.",
         "team": "Yall seen Josh's Team? \ud83d\udc40",
         "auctionValue": 1,
-        "performanceRank": 117,
-        "valueDelta": 184.8,
+        "performanceRank": 115,
+        "valueDelta": 186.8,
         "zTotal": 0.0
+      },
+      {
+        "player": "Cedric Coward",
+        "team": "Yall seen Josh's Team? \ud83d\udc40",
+        "auctionValue": 4,
+        "performanceRank": 38,
+        "valueDelta": 186.3,
+        "zTotal": 2.0
       },
       {
         "player": "Tobias Harris",
         "team": "Banchero Bandits",
         "auctionValue": 1,
-        "performanceRank": 91,
-        "valueDelta": 183.6,
+        "performanceRank": 89,
+        "valueDelta": 185.6,
         "zTotal": 0.0
       },
       {
         "player": "Keldon Johnson",
         "team": "Pauls slightlyaboveaverageteam",
         "auctionValue": 1,
-        "performanceRank": 112,
-        "valueDelta": 183.6,
+        "performanceRank": 111,
+        "valueDelta": 184.6,
         "zTotal": 0.0
       },
       {
         "player": "Anthony Black",
         "team": "Banchero Bandits",
         "auctionValue": 3,
-        "performanceRank": 74,
-        "valueDelta": 171.2,
-        "zTotal": 0.61
+        "performanceRank": 73,
+        "valueDelta": 172.2,
+        "zTotal": 0.64
       },
       {
         "player": "Mitchell Robinson",
         "team": "Y'all Seen Chris's Team?",
         "auctionValue": 1,
-        "performanceRank": 109,
-        "valueDelta": 163.5,
+        "performanceRank": 108,
+        "valueDelta": 164.5,
         "zTotal": 0.0
       },
       {
         "player": "Nikola Vucevic",
         "team": "Pauls slightlyaboveaverageteam",
         "auctionValue": 2,
-        "performanceRank": 96,
-        "valueDelta": 157.6,
+        "performanceRank": 94,
+        "valueDelta": 159.6,
+        "zTotal": 0.0
+      },
+      {
+        "player": "Kristaps Porzingis",
+        "team": "Guard Squad ",
+        "auctionValue": 2,
+        "performanceRank": 93,
+        "valueDelta": 158.5,
         "zTotal": 0.0
       },
       {
         "player": "Brandon Ingram",
         "team": "The ScrobKnobs",
         "auctionValue": 5,
-        "performanceRank": 57,
-        "valueDelta": 156.8,
-        "zTotal": 1.26
-      },
-      {
-        "player": "Kristaps Porzingis",
-        "team": "Guard Squad ",
-        "auctionValue": 2,
-        "performanceRank": 95,
-        "valueDelta": 156.5,
-        "zTotal": 0.0
+        "performanceRank": 56,
+        "valueDelta": 157.8,
+        "zTotal": 1.28
       },
       {
         "player": "Myles Turner",
         "team": "The ScrobKnobs",
         "auctionValue": 3,
-        "performanceRank": 83,
-        "valueDelta": 156.0,
-        "zTotal": 0.25
+        "performanceRank": 82,
+        "valueDelta": 157.0,
+        "zTotal": 0.27
       },
       {
         "player": "Keyonte George",
@@ -11179,15 +11154,15 @@
         "auctionValue": 5,
         "performanceRank": 52,
         "valueDelta": 155.5,
-        "zTotal": 1.38
+        "zTotal": 1.4
       },
       {
         "player": "Jabari Smith Jr.",
         "team": "Banchero Bandits",
         "auctionValue": 3,
-        "performanceRank": 79,
-        "valueDelta": 153.7,
-        "zTotal": 0.41
+        "performanceRank": 78,
+        "valueDelta": 154.7,
+        "zTotal": 0.42
       },
       {
         "player": "Paul George",
@@ -11195,7 +11170,15 @@
         "auctionValue": 8,
         "performanceRank": 24,
         "valueDelta": 145.8,
-        "zTotal": 3.06
+        "zTotal": 3.07
+      },
+      {
+        "player": "DeMar DeRozan",
+        "team": "Joke  Squad",
+        "auctionValue": 3,
+        "performanceRank": 87,
+        "valueDelta": 141.5,
+        "zTotal": 0.0
       },
       {
         "player": "Zach LaVine",
@@ -11203,31 +11186,31 @@
         "auctionValue": 6,
         "performanceRank": 63,
         "valueDelta": 140.3,
-        "zTotal": 0.99
-      },
-      {
-        "player": "DeMar DeRozan",
-        "team": "Joke  Squad",
-        "auctionValue": 3,
-        "performanceRank": 89,
-        "valueDelta": 139.5,
-        "zTotal": 0.0
-      },
-      {
-        "player": "Peyton Watson",
-        "team": "Go Hog Wild",
-        "auctionValue": 4,
-        "performanceRank": 90,
-        "valueDelta": 132.2,
-        "zTotal": 0.0
+        "zTotal": 1.0
       },
       {
         "player": "Julius Randle",
         "team": "Maxey-mum Effort",
         "auctionValue": 6,
-        "performanceRank": 67,
-        "valueDelta": 130.0,
-        "zTotal": 0.85
+        "performanceRank": 61,
+        "valueDelta": 136.0,
+        "zTotal": 1.04
+      },
+      {
+        "player": "Peyton Watson",
+        "team": "Go Hog Wild",
+        "auctionValue": 4,
+        "performanceRank": 88,
+        "valueDelta": 134.2,
+        "zTotal": 0.0
+      },
+      {
+        "player": "Draymond Green",
+        "team": "Maxey-mum Effort",
+        "auctionValue": 4,
+        "performanceRank": 96,
+        "valueDelta": 130.4,
+        "zTotal": 0.0
       },
       {
         "player": "Jaden McDaniels",
@@ -11235,23 +11218,23 @@
         "auctionValue": 10,
         "performanceRank": 22,
         "valueDelta": 128.9,
-        "zTotal": 3.43
-      },
-      {
-        "player": "Draymond Green",
-        "team": "Maxey-mum Effort",
-        "auctionValue": 4,
-        "performanceRank": 98,
-        "valueDelta": 128.4,
-        "zTotal": 0.0
+        "zTotal": 3.44
       },
       {
         "player": "Ausar Thompson",
         "team": "Joke  Squad",
         "auctionValue": 10,
-        "performanceRank": 35,
-        "valueDelta": 122.2,
-        "zTotal": 2.15
+        "performanceRank": 33,
+        "valueDelta": 124.2,
+        "zTotal": 2.18
+      },
+      {
+        "player": "Tyler Herro",
+        "team": "Go Hog Wild",
+        "auctionValue": 8,
+        "performanceRank": 44,
+        "valueDelta": 121.6,
+        "zTotal": 1.72
       },
       {
         "player": "Cameron Boozer",
@@ -11259,15 +11242,7 @@
         "auctionValue": 10,
         "performanceRank": 26,
         "valueDelta": 120.7,
-        "zTotal": 2.7
-      },
-      {
-        "player": "Tyler Herro",
-        "team": "Go Hog Wild",
-        "auctionValue": 8,
-        "performanceRank": 45,
-        "valueDelta": 120.6,
-        "zTotal": 1.71
+        "zTotal": 2.73
       },
       {
         "player": "VJ Edgecombe",
@@ -11275,7 +11250,7 @@
         "auctionValue": 7,
         "performanceRank": 60,
         "valueDelta": 120.3,
-        "zTotal": 1.18
+        "zTotal": 1.2
       },
       {
         "player": "OG Anunoby",
@@ -11283,7 +11258,23 @@
         "auctionValue": 7,
         "performanceRank": 64,
         "valueDelta": 118.4,
-        "zTotal": 0.95
+        "zTotal": 0.97
+      },
+      {
+        "player": "Herbert Jones",
+        "team": "Pauls slightlyaboveaverageteam",
+        "auctionValue": 1,
+        "performanceRank": 169,
+        "valueDelta": 114.0,
+        "zTotal": 0.0
+      },
+      {
+        "player": "Quentin Grimes",
+        "team": "Y'all Seen Chris's Team?",
+        "auctionValue": 6,
+        "performanceRank": 92,
+        "valueDelta": 113.4,
+        "zTotal": 0.0
       },
       {
         "player": "Stephon Castle",
@@ -11291,15 +11282,7 @@
         "auctionValue": 10,
         "performanceRank": 42,
         "valueDelta": 113.1,
-        "zTotal": 1.79
-      },
-      {
-        "player": "Quentin Grimes",
-        "team": "Y'all Seen Chris's Team?",
-        "auctionValue": 6,
-        "performanceRank": 94,
-        "valueDelta": 111.4,
-        "zTotal": 0.0
+        "zTotal": 1.81
       },
       {
         "player": "Franz Wagner",
@@ -11307,23 +11290,7 @@
         "auctionValue": 12,
         "performanceRank": 19,
         "valueDelta": 111.0,
-        "zTotal": 4.07
-      },
-      {
-        "player": "Immanuel Quickley",
-        "team": "UM FSU friends",
-        "auctionValue": 7,
-        "performanceRank": 80,
-        "valueDelta": 108.7,
-        "zTotal": 0.39
-      },
-      {
-        "player": "Herbert Jones",
-        "team": "Pauls slightlyaboveaverageteam",
-        "auctionValue": 1,
-        "performanceRank": 176,
-        "valueDelta": 107.0,
-        "zTotal": 0.0
+        "zTotal": 4.1
       },
       {
         "player": "Caleb Wilson",
@@ -11331,71 +11298,79 @@
         "auctionValue": 10,
         "performanceRank": 49,
         "valueDelta": 104.0,
-        "zTotal": 1.5
+        "zTotal": 1.52
       },
       {
         "player": "Ty Jerome",
         "team": "Y'all Seen Chris's Team?",
         "auctionValue": 10,
-        "performanceRank": 48,
-        "valueDelta": 100.8,
-        "zTotal": 1.61
+        "performanceRank": 47,
+        "valueDelta": 101.8,
+        "zTotal": 1.63
       },
       {
         "player": "Tre Johnson",
         "team": "Pauls slightlyaboveaverageteam",
         "auctionValue": 1,
-        "performanceRank": 177,
-        "valueDelta": 99.7,
+        "performanceRank": 175,
+        "valueDelta": 101.7,
         "zTotal": 0.0
-      },
-      {
-        "player": "Zion Williamson",
-        "team": "Book Club",
-        "auctionValue": 13,
-        "performanceRank": 32,
-        "valueDelta": 93.8,
-        "zTotal": 2.31
       },
       {
         "player": "Kyrie Irving",
         "team": "Banchero Bandits",
         "auctionValue": 12,
-        "performanceRank": 36,
-        "valueDelta": 91.9,
-        "zTotal": 2.06
+        "performanceRank": 35,
+        "valueDelta": 92.9,
+        "zTotal": 2.07
+      },
+      {
+        "player": "Zion Williamson",
+        "team": "Book Club",
+        "auctionValue": 13,
+        "performanceRank": 34,
+        "valueDelta": 91.8,
+        "zTotal": 2.11
       },
       {
         "player": "Miles Bridges",
         "team": "Maxey-mum Effort",
         "auctionValue": 8,
-        "performanceRank": 87,
-        "valueDelta": 89.1,
-        "zTotal": 0.09
+        "performanceRank": 86,
+        "valueDelta": 90.1,
+        "zTotal": 0.11
       },
       {
         "player": "Damian Lillard",
         "team": "Maxey-mum Effort",
         "auctionValue": 8,
-        "performanceRank": 85,
-        "valueDelta": 89.0,
-        "zTotal": 0.2
+        "performanceRank": 84,
+        "valueDelta": 90.0,
+        "zTotal": 0.21
       },
       {
         "player": "Michael Porter Jr.",
         "team": "Maxey-mum Effort",
         "auctionValue": 10,
-        "performanceRank": 61,
-        "valueDelta": 81.5,
-        "zTotal": 1.07
+        "performanceRank": 59,
+        "valueDelta": 83.5,
+        "zTotal": 1.22
       },
       {
         "player": "Dejounte Murray",
         "team": "Maxey-mum Effort",
         "auctionValue": 10,
-        "performanceRank": 70,
-        "valueDelta": 74.6,
-        "zTotal": 0.66
+        "performanceRank": 69,
+        "valueDelta": 75.6,
+        "zTotal": 0.69
+      },
+      {
+        "player": "Day'Ron Sharpe",
+        "team": "Go Hog Wild",
+        "auctionValue": 11,
+        "performanceRank": 66,
+        "valueDelta": 74.4,
+        "zTotal": 0.74
       },
       {
         "player": "Devin Vassell",
@@ -11403,23 +11378,15 @@
         "auctionValue": 1,
         "performanceRank": 245,
         "valueDelta": 73.6,
-        "zTotal": -0.27
-      },
-      {
-        "player": "Day'Ron Sharpe",
-        "team": "Go Hog Wild",
-        "auctionValue": 11,
-        "performanceRank": 68,
-        "valueDelta": 72.4,
-        "zTotal": 0.71
+        "zTotal": -0.25
       },
       {
         "player": "LeBron James",
         "team": "Jehn's Bucket Bandits",
         "auctionValue": 16,
-        "performanceRank": 31,
-        "valueDelta": 71.7,
-        "zTotal": 2.33
+        "performanceRank": 30,
+        "valueDelta": 72.7,
+        "zTotal": 2.35
       },
       {
         "player": "Paolo Banchero",
@@ -11427,15 +11394,23 @@
         "auctionValue": 21,
         "performanceRank": 16,
         "valueDelta": 69.9,
-        "zTotal": 4.2
+        "zTotal": 4.22
       },
       {
         "player": "Cason Wallace",
         "team": "Yall seen Josh's Team? \ud83d\udc40",
         "auctionValue": 7,
-        "performanceRank": 125,
-        "valueDelta": 67.8,
+        "performanceRank": 126,
+        "valueDelta": 66.8,
         "zTotal": 0.0
+      },
+      {
+        "player": "Joel Embiid",
+        "team": "Pauls slightlyaboveaverageteam",
+        "auctionValue": 17,
+        "performanceRank": 32,
+        "valueDelta": 66.5,
+        "zTotal": 2.27
       },
       {
         "player": "Duncan Robinson",
@@ -11443,23 +11418,15 @@
         "auctionValue": 1,
         "performanceRank": 250,
         "valueDelta": 66.5,
-        "zTotal": -0.61
-      },
-      {
-        "player": "Joel Embiid",
-        "team": "Pauls slightlyaboveaverageteam",
-        "auctionValue": 17,
-        "performanceRank": 34,
-        "valueDelta": 64.5,
-        "zTotal": 2.25
+        "zTotal": -0.6
       },
       {
         "player": "Daniel Gafford",
         "team": "Guard Squad ",
         "auctionValue": 1,
-        "performanceRank": 261,
-        "valueDelta": 63.9,
-        "zTotal": -1.09
+        "performanceRank": 260,
+        "valueDelta": 64.9,
+        "zTotal": -1.07
       },
       {
         "player": "Chet Holmgren",
@@ -11467,7 +11434,7 @@
         "auctionValue": 22,
         "performanceRank": 20,
         "valueDelta": 61.8,
-        "zTotal": 4.0
+        "zTotal": 4.01
       },
       {
         "player": "Desmond Bane",
@@ -11475,7 +11442,15 @@
         "auctionValue": 16,
         "performanceRank": 40,
         "valueDelta": 60.6,
-        "zTotal": 1.84
+        "zTotal": 1.85
+      },
+      {
+        "player": "Walker Kessler",
+        "team": "Joke  Squad",
+        "auctionValue": 20,
+        "performanceRank": 31,
+        "valueDelta": 59.1,
+        "zTotal": 2.28
       },
       {
         "player": "Deni Avdija",
@@ -11483,31 +11458,31 @@
         "auctionValue": 22,
         "performanceRank": 25,
         "valueDelta": 58.8,
-        "zTotal": 2.84
-      },
-      {
-        "player": "Walker Kessler",
-        "team": "Joke  Squad",
-        "auctionValue": 20,
-        "performanceRank": 33,
-        "valueDelta": 57.1,
-        "zTotal": 2.26
+        "zTotal": 2.86
       },
       {
         "player": "Donovan Clingan",
         "team": "Pauls slightlyaboveaverageteam",
         "auctionValue": 14,
-        "performanceRank": 59,
-        "valueDelta": 56.3,
-        "zTotal": 1.23
+        "performanceRank": 58,
+        "valueDelta": 57.3,
+        "zTotal": 1.25
       },
       {
         "player": "Dylan Harper",
         "team": "Book Club",
         "auctionValue": 11,
-        "performanceRank": 84,
-        "valueDelta": 52.2,
-        "zTotal": 0.21
+        "performanceRank": 83,
+        "valueDelta": 53.2,
+        "zTotal": 0.23
+      },
+      {
+        "player": "Darius Garland",
+        "team": "Maxey-mum Effort",
+        "auctionValue": 13,
+        "performanceRank": 71,
+        "valueDelta": 52.7,
+        "zTotal": 0.65
       },
       {
         "player": "Nickeil Alexander-Walker",
@@ -11515,15 +11490,7 @@
         "auctionValue": 15,
         "performanceRank": 62,
         "valueDelta": 51.2,
-        "zTotal": 1.01
-      },
-      {
-        "player": "Darius Garland",
-        "team": "Maxey-mum Effort",
-        "auctionValue": 13,
-        "performanceRank": 73,
-        "valueDelta": 50.7,
-        "zTotal": 0.63
+        "zTotal": 1.02
       },
       {
         "player": "Jamal Murray",
@@ -11531,7 +11498,7 @@
         "auctionValue": 27,
         "performanceRank": 6,
         "valueDelta": 50.6,
-        "zTotal": 6.28
+        "zTotal": 6.29
       },
       {
         "player": "Jaylen Brown",
@@ -11539,15 +11506,15 @@
         "auctionValue": 13,
         "performanceRank": 72,
         "valueDelta": 49.6,
-        "zTotal": 0.63
+        "zTotal": 0.64
       },
       {
         "player": "Darryn Peterson",
         "team": "UM FSU friends",
         "auctionValue": 12,
-        "performanceRank": 86,
-        "valueDelta": 48.2,
-        "zTotal": 0.14
+        "performanceRank": 85,
+        "valueDelta": 49.2,
+        "zTotal": 0.16
       },
       {
         "player": "Brook Lopez",
@@ -11555,23 +11522,23 @@
         "auctionValue": 1,
         "performanceRank": 275,
         "valueDelta": 45.7,
-        "zTotal": -1.78
+        "zTotal": -1.77
       },
       {
         "player": "Jakob Poeltl",
         "team": "The ScrobKnobs",
         "auctionValue": 1,
-        "performanceRank": 280,
-        "valueDelta": 42.8,
-        "zTotal": -2.06
+        "performanceRank": 278,
+        "valueDelta": 44.8,
+        "zTotal": -1.9
       },
       {
         "player": "Isaiah Hartenstein",
         "team": "Y'all Seen Chris's Team?",
         "auctionValue": 1,
-        "performanceRank": 264,
-        "valueDelta": 39.9,
-        "zTotal": -1.26
+        "performanceRank": 262,
+        "valueDelta": 41.9,
+        "zTotal": -1.24
       },
       {
         "player": "Austin Reaves",
@@ -11579,7 +11546,7 @@
         "auctionValue": 25,
         "performanceRank": 29,
         "valueDelta": 38.1,
-        "zTotal": 2.46
+        "zTotal": 2.47
       },
       {
         "player": "Alperen Sengun",
@@ -11587,23 +11554,23 @@
         "auctionValue": 28,
         "performanceRank": 17,
         "valueDelta": 37.5,
-        "zTotal": 4.18
+        "zTotal": 4.2
       },
       {
         "player": "Anthony Davis",
         "team": "Jehn's Bucket Bandits",
         "auctionValue": 29,
-        "performanceRank": 13,
-        "valueDelta": 37.3,
-        "zTotal": 4.71
+        "performanceRank": 14,
+        "valueDelta": 36.3,
+        "zTotal": 4.72
       },
       {
         "player": "Stephen Curry",
         "team": "The ScrobKnobs",
         "auctionValue": 32,
-        "performanceRank": 10,
-        "valueDelta": 36.1,
-        "zTotal": 5.14
+        "performanceRank": 11,
+        "valueDelta": 35.1,
+        "zTotal": 5.13
       },
       {
         "player": "Julian Champagnie",
@@ -11611,7 +11578,7 @@
         "auctionValue": 1,
         "performanceRank": 281,
         "valueDelta": 33.4,
-        "zTotal": -2.11
+        "zTotal": -2.1
       },
       {
         "player": "Bam Adebayo",
@@ -11619,15 +11586,7 @@
         "auctionValue": 27,
         "performanceRank": 27,
         "valueDelta": 31.7,
-        "zTotal": 2.62
-      },
-      {
-        "player": "Brandon Miller",
-        "team": "Guard Squad ",
-        "auctionValue": 13,
-        "performanceRank": 88,
-        "valueDelta": 31.5,
-        "zTotal": 0.04
+        "zTotal": 2.59
       },
       {
         "player": "Lauri Markkanen",
@@ -11635,7 +11594,7 @@
         "auctionValue": 16,
         "performanceRank": 76,
         "valueDelta": 28.8,
-        "zTotal": 0.58
+        "zTotal": 0.59
       },
       {
         "player": "Kawhi Leonard",
@@ -11643,23 +11602,15 @@
         "auctionValue": 39,
         "performanceRank": 7,
         "valueDelta": 28.6,
-        "zTotal": 6.18
+        "zTotal": 6.19
       },
       {
         "player": "James Harden",
         "team": "The ScrobKnobs",
         "auctionValue": 23,
-        "performanceRank": 47,
-        "valueDelta": 26.4,
-        "zTotal": 1.65
-      },
-      {
-        "player": "De'Anthony Melton",
-        "team": "Jehn's Bucket Bandits",
-        "auctionValue": 1,
-        "performanceRank": 265,
-        "valueDelta": 26.4,
-        "zTotal": -1.28
+        "performanceRank": 46,
+        "valueDelta": 27.4,
+        "zTotal": 1.68
       },
       {
         "player": "Toumani Camara",
@@ -11667,55 +11618,71 @@
         "auctionValue": 1,
         "performanceRank": 284,
         "valueDelta": 26.2,
-        "zTotal": -2.19
-      },
-      {
-        "player": "Jeremiah Fears",
-        "team": "Joke  Squad",
-        "auctionValue": 1,
-        "performanceRank": 239,
-        "valueDelta": 25.1,
-        "zTotal": -0.02
+        "zTotal": -2.18
       },
       {
         "player": "Tari Eason",
         "team": "Go Hog Wild",
         "auctionValue": 1,
-        "performanceRank": 274,
-        "valueDelta": 23.7,
-        "zTotal": -1.64
+        "performanceRank": 273,
+        "valueDelta": 24.7,
+        "zTotal": -1.62
       },
       {
         "player": "Jarrett Allen",
         "team": "Joke  Squad",
         "auctionValue": 19,
-        "performanceRank": 69,
-        "valueDelta": 23.2,
-        "zTotal": 0.7
+        "performanceRank": 68,
+        "valueDelta": 24.2,
+        "zTotal": 0.71
+      },
+      {
+        "player": "Jeremiah Fears",
+        "team": "Joke  Squad",
+        "auctionValue": 1,
+        "performanceRank": 240,
+        "valueDelta": 24.1,
+        "zTotal": -0.15
+      },
+      {
+        "player": "De'Anthony Melton",
+        "team": "Jehn's Bucket Bandits",
+        "auctionValue": 1,
+        "performanceRank": 270,
+        "valueDelta": 21.4,
+        "zTotal": -1.49
       },
       {
         "player": "Karl-Anthony Towns",
         "team": "Jehn's Bucket Bandits",
         "auctionValue": 45,
-        "performanceRank": 12,
-        "valueDelta": 19.4,
-        "zTotal": 5.0
+        "performanceRank": 13,
+        "valueDelta": 18.4,
+        "zTotal": 5.01
       },
       {
-        "player": "Cade Cunningham",
+        "player": "Trey Murphy III",
         "team": "Yall seen Josh's Team? \ud83d\udc40",
-        "auctionValue": 49,
-        "performanceRank": 9,
+        "auctionValue": 24,
+        "performanceRank": 51,
         "valueDelta": 18.2,
-        "zTotal": 5.34
+        "zTotal": 1.42
       },
       {
         "player": "Dyson Daniels",
         "team": "Yall seen Josh's Team? \ud83d\udc40",
         "auctionValue": 20,
-        "performanceRank": 71,
-        "valueDelta": 17.0,
-        "zTotal": 0.65
+        "performanceRank": 70,
+        "valueDelta": 18.0,
+        "zTotal": 0.68
+      },
+      {
+        "player": "Cade Cunningham",
+        "team": "Yall seen Josh's Team? \ud83d\udc40",
+        "auctionValue": 49,
+        "performanceRank": 10,
+        "valueDelta": 17.2,
+        "zTotal": 5.37
       },
       {
         "player": "Alex Caruso",
@@ -11723,7 +11690,7 @@
         "auctionValue": 1,
         "performanceRank": 252,
         "valueDelta": 16.3,
-        "zTotal": -0.66
+        "zTotal": -0.64
       },
       {
         "player": "Cooper Flagg",
@@ -11731,23 +11698,7 @@
         "auctionValue": 52,
         "performanceRank": 5,
         "valueDelta": 13.9,
-        "zTotal": 7.35
-      },
-      {
-        "player": "Trey Murphy III",
-        "team": "Yall seen Josh's Team? \ud83d\udc40",
-        "auctionValue": 24,
-        "performanceRank": 56,
-        "valueDelta": 13.2,
-        "zTotal": 1.29
-      },
-      {
-        "player": "Giannis Antetokounmpo",
-        "team": "Joke  Squad",
-        "auctionValue": 51,
-        "performanceRank": 8,
-        "valueDelta": 13.0,
-        "zTotal": 5.52
+        "zTotal": 7.37
       },
       {
         "player": "Donovan Mitchell",
@@ -11755,7 +11706,23 @@
         "auctionValue": 39,
         "performanceRank": 21,
         "valueDelta": 12.5,
-        "zTotal": 3.92
+        "zTotal": 3.94
+      },
+      {
+        "player": "Giannis Antetokounmpo",
+        "team": "Joke  Squad",
+        "auctionValue": 51,
+        "performanceRank": 9,
+        "valueDelta": 12.0,
+        "zTotal": 5.53
+      },
+      {
+        "player": "Devin Booker",
+        "team": "Book Club",
+        "auctionValue": 30,
+        "performanceRank": 37,
+        "valueDelta": 11.2,
+        "zTotal": 2.02
       },
       {
         "player": "Trae Young",
@@ -11763,23 +11730,7 @@
         "auctionValue": 26,
         "performanceRank": 54,
         "valueDelta": 11.0,
-        "zTotal": 1.3
-      },
-      {
-        "player": "Devin Booker",
-        "team": "Book Club",
-        "auctionValue": 30,
-        "performanceRank": 38,
-        "valueDelta": 10.2,
-        "zTotal": 2.01
-      },
-      {
-        "player": "Jayson Tatum",
-        "team": "Banchero Bandits",
-        "auctionValue": 51,
-        "performanceRank": 14,
-        "valueDelta": 9.1,
-        "zTotal": 4.66
+        "zTotal": 1.33
       },
       {
         "player": "Luka Doncic",
@@ -11787,7 +11738,23 @@
         "auctionValue": 64,
         "performanceRank": 2,
         "valueDelta": 8.5,
-        "zTotal": 11.34
+        "zTotal": 11.35
+      },
+      {
+        "player": "Ace Bailey",
+        "team": "Go Hog Wild",
+        "auctionValue": 3,
+        "performanceRank": 239,
+        "valueDelta": 8.3,
+        "zTotal": -0.12
+      },
+      {
+        "player": "Jayson Tatum",
+        "team": "Banchero Bandits",
+        "auctionValue": 51,
+        "performanceRank": 15,
+        "valueDelta": 8.1,
+        "zTotal": 4.68
       },
       {
         "player": "Jalen Brunson",
@@ -11795,23 +11762,23 @@
         "auctionValue": 26,
         "performanceRank": 53,
         "valueDelta": 7.8,
-        "zTotal": 1.32
+        "zTotal": 1.34
       },
       {
-        "player": "Ace Bailey",
-        "team": "Go Hog Wild",
-        "auctionValue": 3,
-        "performanceRank": 241,
-        "valueDelta": 6.3,
-        "zTotal": -0.13
+        "player": "Tyrese Haliburton",
+        "team": "Jehn's Bucket Bandits",
+        "auctionValue": 57,
+        "performanceRank": 8,
+        "valueDelta": 6.7,
+        "zTotal": 5.8
       },
       {
         "player": "Scottie Barnes",
         "team": "Y'all Seen Chris's Team?",
         "auctionValue": 57,
-        "performanceRank": 11,
-        "valueDelta": 5.8,
-        "zTotal": 5.11
+        "performanceRank": 12,
+        "valueDelta": 4.8,
+        "zTotal": 5.06
       },
       {
         "player": "Anthony Edwards",
@@ -11827,23 +11794,15 @@
         "auctionValue": 74,
         "performanceRank": 1,
         "valueDelta": 3.2,
-        "zTotal": 13.47
-      },
-      {
-        "player": "Derik Queen",
-        "team": "Yall seen Josh's Team? \ud83d\udc40",
-        "auctionValue": 1,
-        "performanceRank": 268,
-        "valueDelta": 2.4,
-        "zTotal": -1.32
+        "zTotal": 13.46
       },
       {
         "player": "RJ Barrett",
         "team": "Book Club",
         "auctionValue": 1,
-        "performanceRank": 283,
-        "valueDelta": 2.1,
-        "zTotal": -2.15
+        "performanceRank": 282,
+        "valueDelta": 3.1,
+        "zTotal": -2.13
       },
       {
         "player": "Jaime Jaquez Jr.",
@@ -11851,15 +11810,15 @@
         "auctionValue": 1,
         "performanceRank": 306,
         "valueDelta": 2.1,
-        "zTotal": -3.54
+        "zTotal": -3.52
       },
       {
-        "player": "Tyrese Haliburton",
-        "team": "Jehn's Bucket Bandits",
-        "auctionValue": 57,
-        "performanceRank": 15,
-        "valueDelta": -0.3,
-        "zTotal": 4.3
+        "player": "Kris Dunn",
+        "team": "Pauls slightlyaboveaverageteam",
+        "auctionValue": 1,
+        "performanceRank": 267,
+        "valueDelta": -0.8,
+        "zTotal": -1.4
       },
       {
         "player": "Nikola Jokic",
@@ -11867,7 +11826,7 @@
         "auctionValue": 86,
         "performanceRank": 3,
         "valueDelta": -0.9,
-        "zTotal": 9.4
+        "zTotal": 9.43
       },
       {
         "player": "Jalen Johnson",
@@ -11875,15 +11834,15 @@
         "auctionValue": 51,
         "performanceRank": 28,
         "valueDelta": -2.8,
-        "zTotal": 2.54
+        "zTotal": 2.57
       },
       {
-        "player": "Kris Dunn",
-        "team": "Pauls slightlyaboveaverageteam",
+        "player": "Derik Queen",
+        "team": "Yall seen Josh's Team? \ud83d\udc40",
         "auctionValue": 1,
-        "performanceRank": 270,
-        "valueDelta": -3.8,
-        "zTotal": -1.43
+        "performanceRank": 274,
+        "valueDelta": -3.6,
+        "zTotal": -1.66
       },
       {
         "player": "Tyrese Maxey",
@@ -11891,7 +11850,7 @@
         "auctionValue": 59,
         "performanceRank": 23,
         "valueDelta": -10.4,
-        "zTotal": 3.28
+        "zTotal": 3.29
       },
       {
         "player": "Shai Gilgeous-Alexander",
@@ -11899,7 +11858,7 @@
         "auctionValue": 70,
         "performanceRank": 18,
         "valueDelta": -11.7,
-        "zTotal": 4.16
+        "zTotal": 4.17
       },
       {
         "player": "LaMelo Ball",
@@ -11907,31 +11866,31 @@
         "auctionValue": 45,
         "performanceRank": 41,
         "valueDelta": -11.7,
-        "zTotal": 1.79
+        "zTotal": 1.82
       },
       {
         "player": "Coby White",
         "team": "Pauls slightlyaboveaverageteam",
         "auctionValue": 2,
-        "performanceRank": 262,
-        "valueDelta": -12.6,
-        "zTotal": -1.11
-      },
-      {
-        "player": "Collin Murray-Boyles",
-        "team": "Banchero Bandits",
-        "auctionValue": 2,
-        "performanceRank": 276,
-        "valueDelta": -14.0,
-        "zTotal": -1.83
+        "performanceRank": 263,
+        "valueDelta": -13.6,
+        "zTotal": -1.24
       },
       {
         "player": "Derrick White",
         "team": "Guard Squad ",
         "auctionValue": 26,
-        "performanceRank": 78,
+        "performanceRank": 77,
+        "valueDelta": -14.1,
+        "zTotal": 0.55
+      },
+      {
+        "player": "Kevin Durant",
+        "team": "Book Club",
+        "auctionValue": 36,
+        "performanceRank": 57,
         "valueDelta": -15.1,
-        "zTotal": 0.52
+        "zTotal": 1.27
       },
       {
         "player": "Domantas Sabonis",
@@ -11939,31 +11898,31 @@
         "auctionValue": 36,
         "performanceRank": 55,
         "valueDelta": -15.2,
-        "zTotal": 1.3
+        "zTotal": 1.32
       },
       {
-        "player": "Kevin Durant",
-        "team": "Book Club",
-        "auctionValue": 36,
-        "performanceRank": 58,
-        "valueDelta": -16.1,
-        "zTotal": 1.26
+        "player": "Collin Murray-Boyles",
+        "team": "Banchero Bandits",
+        "auctionValue": 2,
+        "performanceRank": 279,
+        "valueDelta": -17.0,
+        "zTotal": -1.94
       },
       {
         "player": "Dillon Brooks",
         "team": "Banchero Bandits",
         "auctionValue": 1,
-        "performanceRank": 315,
-        "valueDelta": -21.5,
-        "zTotal": -4.04
+        "performanceRank": 314,
+        "valueDelta": -20.5,
+        "zTotal": -4.02
       },
       {
         "player": "Jalen Duren",
         "team": "Y'all Seen Chris's Team?",
         "auctionValue": 28,
-        "performanceRank": 75,
-        "valueDelta": -22.6,
-        "zTotal": 0.61
+        "performanceRank": 74,
+        "valueDelta": -21.6,
+        "zTotal": 0.62
       },
       {
         "player": "Khaman Maluach",
@@ -11971,7 +11930,7 @@
         "auctionValue": 1,
         "performanceRank": 304,
         "valueDelta": -25.2,
-        "zTotal": -3.37
+        "zTotal": -3.35
       },
       {
         "player": "CJ McCollum",
@@ -11979,23 +11938,23 @@
         "auctionValue": 4,
         "performanceRank": 249,
         "valueDelta": -28.9,
-        "zTotal": -0.6
+        "zTotal": -0.58
       },
       {
         "player": "Sam Merrill",
         "team": "Jehn's Bucket Bandits",
         "auctionValue": 1,
-        "performanceRank": 316,
-        "valueDelta": -35.1,
-        "zTotal": -4.06
+        "performanceRank": 315,
+        "valueDelta": -34.1,
+        "zTotal": -4.04
       },
       {
         "player": "Evan Mobley",
         "team": "Yall seen Josh's Team? \ud83d\udc40",
         "auctionValue": 34,
-        "performanceRank": 81,
-        "valueDelta": -37.0,
-        "zTotal": 0.33
+        "performanceRank": 79,
+        "valueDelta": -35.0,
+        "zTotal": 0.34
       },
       {
         "player": "Ajay Mitchell",
@@ -12003,31 +11962,47 @@
         "auctionValue": 5,
         "performanceRank": 256,
         "valueDelta": -38.0,
-        "zTotal": -0.95
+        "zTotal": -0.93
       },
       {
         "player": "Collin Gillespie",
         "team": "Go Hog Wild",
         "auctionValue": 2,
-        "performanceRank": 295,
-        "valueDelta": -39.3,
-        "zTotal": -2.73
+        "performanceRank": 294,
+        "valueDelta": -38.3,
+        "zTotal": -2.7
       },
       {
         "player": "Fred VanVleet",
         "team": "Maxey-mum Effort",
         "auctionValue": 5,
-        "performanceRank": 254,
-        "valueDelta": -44.4,
-        "zTotal": -0.78
+        "performanceRank": 253,
+        "valueDelta": -43.4,
+        "zTotal": -0.75
+      },
+      {
+        "player": "Immanuel Quickley",
+        "team": "UM FSU friends",
+        "auctionValue": 7,
+        "performanceRank": 237,
+        "valueDelta": -48.3,
+        "zTotal": -0.05
       },
       {
         "player": "Egor Demin",
         "team": "Y'all Seen Chris's Team?",
         "auctionValue": 2,
-        "performanceRank": 321,
-        "valueDelta": -61.1,
-        "zTotal": -4.5
+        "performanceRank": 322,
+        "valueDelta": -62.1,
+        "zTotal": -4.76
+      },
+      {
+        "player": "AJ Dybantsa",
+        "team": "Guard Squad ",
+        "auctionValue": 6,
+        "performanceRank": 264,
+        "valueDelta": -69.1,
+        "zTotal": -1.27
       },
       {
         "player": "Norman Powell",
@@ -12035,23 +12010,7 @@
         "auctionValue": 7,
         "performanceRank": 257,
         "valueDelta": -70.4,
-        "zTotal": -1.0
-      },
-      {
-        "player": "AJ Dybantsa",
-        "team": "Guard Squad ",
-        "auctionValue": 6,
-        "performanceRank": 266,
-        "valueDelta": -71.1,
-        "zTotal": -1.29
-      },
-      {
-        "player": "Jared McCain",
-        "team": "Book Club",
-        "auctionValue": 3,
-        "performanceRank": 310,
-        "valueDelta": -73.1,
-        "zTotal": -3.66
+        "zTotal": -0.99
       },
       {
         "player": "John Collins",
@@ -12059,7 +12018,23 @@
         "auctionValue": 3,
         "performanceRank": 308,
         "valueDelta": -73.2,
-        "zTotal": -3.56
+        "zTotal": -3.55
+      },
+      {
+        "player": "Jared McCain",
+        "team": "Book Club",
+        "auctionValue": 3,
+        "performanceRank": 311,
+        "valueDelta": -74.1,
+        "zTotal": -3.65
+      },
+      {
+        "player": "Andrew Wiggins",
+        "team": "Guard Squad ",
+        "auctionValue": 3,
+        "performanceRank": 319,
+        "valueDelta": -77.9,
+        "zTotal": -4.34
       },
       {
         "player": "Ja Morant",
@@ -12067,15 +12042,7 @@
         "auctionValue": 8,
         "performanceRank": 246,
         "valueDelta": -78.3,
-        "zTotal": -0.55
-      },
-      {
-        "player": "Andrew Wiggins",
-        "team": "Guard Squad ",
-        "auctionValue": 3,
-        "performanceRank": 320,
-        "valueDelta": -78.9,
-        "zTotal": -4.45
+        "zTotal": -0.53
       },
       {
         "player": "Ryan Rollins",
@@ -12083,23 +12050,7 @@
         "auctionValue": 5,
         "performanceRank": 293,
         "valueDelta": -81.3,
-        "zTotal": -2.71
-      },
-      {
-        "player": "Brandin Podziemski",
-        "team": "Go Hog Wild",
-        "auctionValue": 8,
-        "performanceRank": 255,
-        "valueDelta": -83.1,
-        "zTotal": -0.84
-      },
-      {
-        "player": "Keegan Murray",
-        "team": "Yall seen Josh's Team? \ud83d\udc40",
-        "auctionValue": 3,
-        "performanceRank": 319,
-        "valueDelta": -88.4,
-        "zTotal": -4.39
+        "zTotal": -2.68
       },
       {
         "player": "Onyeka Okongwu",
@@ -12107,15 +12058,31 @@
         "auctionValue": 9,
         "performanceRank": 248,
         "valueDelta": -88.7,
-        "zTotal": -0.6
+        "zTotal": -0.58
+      },
+      {
+        "player": "Keegan Murray",
+        "team": "Yall seen Josh's Team? \ud83d\udc40",
+        "auctionValue": 3,
+        "performanceRank": 320,
+        "valueDelta": -89.4,
+        "zTotal": -4.37
       },
       {
         "player": "Matas Buzelis",
         "team": "Joke  Squad",
         "auctionValue": 9,
-        "performanceRank": 253,
-        "valueDelta": -91.6,
-        "zTotal": -0.75
+        "performanceRank": 255,
+        "valueDelta": -93.6,
+        "zTotal": -0.88
+      },
+      {
+        "player": "Brandin Podziemski",
+        "team": "Go Hog Wild",
+        "auctionValue": 8,
+        "performanceRank": 266,
+        "valueDelta": -94.1,
+        "zTotal": -1.4
       },
       {
         "player": "Jalen Suggs",
@@ -12123,15 +12090,15 @@
         "auctionValue": 6,
         "performanceRank": 296,
         "valueDelta": -94.8,
-        "zTotal": -3.01
+        "zTotal": -2.98
       },
       {
         "player": "Reed Sheppard",
         "team": "Joke  Squad",
         "auctionValue": 6,
-        "performanceRank": 299,
-        "valueDelta": -99.9,
-        "zTotal": -3.13
+        "performanceRank": 301,
+        "valueDelta": -101.9,
+        "zTotal": -3.11
       },
       {
         "player": "Aaron Gordon",
@@ -12139,31 +12106,39 @@
         "auctionValue": 5,
         "performanceRank": 318,
         "valueDelta": -102.1,
-        "zTotal": -4.33
+        "zTotal": -4.31
+      },
+      {
+        "player": "Brandon Miller",
+        "team": "Guard Squad ",
+        "auctionValue": 13,
+        "performanceRank": 241,
+        "valueDelta": -121.5,
+        "zTotal": -0.16
       },
       {
         "player": "Payton Pritchard",
         "team": "Y'all Seen Chris's Team?",
         "auctionValue": 9,
-        "performanceRank": 287,
-        "valueDelta": -123.5,
-        "zTotal": -2.41
-      },
-      {
-        "player": "Mikal Bridges",
-        "team": "Book Club",
-        "auctionValue": 7,
-        "performanceRank": 309,
-        "valueDelta": -130.8,
-        "zTotal": -3.65
+        "performanceRank": 285,
+        "valueDelta": -121.5,
+        "zTotal": -2.39
       },
       {
         "player": "Jalen Green",
         "team": "Book Club",
         "auctionValue": 7,
-        "performanceRank": 322,
-        "valueDelta": -131.2,
-        "zTotal": -4.68
+        "performanceRank": 321,
+        "valueDelta": -130.2,
+        "zTotal": -4.58
+      },
+      {
+        "player": "Mikal Bridges",
+        "team": "Book Club",
+        "auctionValue": 7,
+        "performanceRank": 310,
+        "valueDelta": -131.8,
+        "zTotal": -3.63
       },
       {
         "player": "Rudy Gobert",
@@ -12171,47 +12146,47 @@
         "auctionValue": 7,
         "performanceRank": 324,
         "valueDelta": -139.5,
-        "zTotal": -5.38
+        "zTotal": -5.36
       },
       {
         "player": "Zach Edey",
         "team": "Banchero Bandits",
         "auctionValue": 11,
-        "performanceRank": 279,
-        "valueDelta": -140.7,
-        "zTotal": -2.03
+        "performanceRank": 280,
+        "valueDelta": -141.7,
+        "zTotal": -2.02
       },
       {
         "player": "De'Aaron Fox",
         "team": "Book Club",
         "auctionValue": 14,
-        "performanceRank": 263,
-        "valueDelta": -145.6,
-        "zTotal": -1.23
-      },
-      {
-        "player": "Pascal Siakam",
-        "team": "Joke  Squad",
-        "auctionValue": 22,
-        "performanceRank": 240,
-        "valueDelta": -162.4,
-        "zTotal": -0.07
+        "performanceRank": 261,
+        "valueDelta": -143.6,
+        "zTotal": -1.2
       },
       {
         "player": "Naz Reid",
         "team": "Pauls slightlyaboveaverageteam",
         "auctionValue": 17,
-        "performanceRank": 260,
-        "valueDelta": -163.6,
-        "zTotal": -1.02
+        "performanceRank": 254,
+        "valueDelta": -157.6,
+        "zTotal": -0.81
+      },
+      {
+        "player": "Pascal Siakam",
+        "team": "Joke  Squad",
+        "auctionValue": 22,
+        "performanceRank": 238,
+        "valueDelta": -160.4,
+        "zTotal": -0.11
       },
       {
         "player": "Kel'el Ware",
         "team": "UM FSU friends",
         "auctionValue": 16,
-        "performanceRank": 273,
-        "valueDelta": -166.1,
-        "zTotal": -1.56
+        "performanceRank": 272,
+        "valueDelta": -165.1,
+        "zTotal": -1.54
       },
       {
         "player": "Amen Thompson",
@@ -12219,7 +12194,7 @@
         "auctionValue": 23,
         "performanceRank": 251,
         "valueDelta": -179.7,
-        "zTotal": -0.65
+        "zTotal": -0.64
       },
       {
         "player": "Josh Hart",
@@ -12227,23 +12202,23 @@
         "auctionValue": 12,
         "performanceRank": 313,
         "valueDelta": -180.9,
-        "zTotal": -3.85
+        "zTotal": -3.81
       },
       {
         "player": "Jaren Jackson Jr.",
         "team": "Y'all Seen Chris's Team?",
         "auctionValue": 18,
-        "performanceRank": 277,
-        "valueDelta": -182.7,
-        "zTotal": -1.86
+        "performanceRank": 276,
+        "valueDelta": -181.7,
+        "zTotal": -1.84
       },
       {
         "player": "Ivica Zubac",
         "team": "UM FSU friends",
         "auctionValue": 16,
-        "performanceRank": 312,
-        "valueDelta": -203.0,
-        "zTotal": -3.84
+        "performanceRank": 300,
+        "valueDelta": -191.0,
+        "zTotal": -3.09
       },
       {
         "player": "Jalen Williams",
@@ -12251,7 +12226,7 @@
         "auctionValue": 22,
         "performanceRank": 290,
         "valueDelta": -210.3,
-        "zTotal": -2.62
+        "zTotal": -2.59
       },
       {
         "player": "Kon Knueppel",
@@ -12259,7 +12234,7 @@
         "auctionValue": 15,
         "performanceRank": 327,
         "valueDelta": -215.9,
-        "zTotal": -15.46
+        "zTotal": -15.43
       },
       {
         "player": "Alex Sarr",
@@ -12267,15 +12242,15 @@
         "auctionValue": 23,
         "performanceRank": 292,
         "valueDelta": -216.5,
-        "zTotal": -2.69
+        "zTotal": -2.67
       },
       {
         "player": "Josh Giddey",
         "team": "Guard Squad ",
         "auctionValue": 37,
-        "performanceRank": 285,
-        "valueDelta": -247.3,
-        "zTotal": -2.2
+        "performanceRank": 283,
+        "valueDelta": -245.3,
+        "zTotal": -2.16
       }
     ],
     "team_grades": [
@@ -12286,57 +12261,57 @@
       },
       {
         "team": "Jehn's Bucket Bandits",
-        "avgValueDelta": 62.5,
+        "avgValueDelta": 62.8,
         "picksTracked": 13
       },
       {
         "team": "Go Hog Wild",
-        "avgValueDelta": 57.0,
+        "avgValueDelta": 56.9,
         "picksTracked": 13
       },
       {
         "team": "Maxey-mum Effort",
-        "avgValueDelta": 51.6,
+        "avgValueDelta": 52.8,
         "picksTracked": 13
       },
       {
         "team": "Banchero Bandits",
-        "avgValueDelta": 48.3,
+        "avgValueDelta": 48.4,
         "picksTracked": 13
       },
       {
         "team": "Pauls slightlyaboveaverageteam",
-        "avgValueDelta": 40.0,
+        "avgValueDelta": 41.8,
         "picksTracked": 13
       },
       {
         "team": "Y'all Seen Chris's Team?",
-        "avgValueDelta": 23.6,
+        "avgValueDelta": 23.0,
         "picksTracked": 13
       },
       {
         "team": "Joke  Squad",
-        "avgValueDelta": 9.0,
-        "picksTracked": 13
-      },
-      {
-        "team": "Guard Squad ",
-        "avgValueDelta": -2.1,
+        "avgValueDelta": 9.3,
         "picksTracked": 13
       },
       {
         "team": "Yall seen Josh's Team? \ud83d\udc40",
-        "avgValueDelta": -8.9,
+        "avgValueDelta": -8.8,
         "picksTracked": 13
       },
       {
-        "team": "UM FSU friends",
-        "avgValueDelta": -19.3,
+        "team": "Guard Squad ",
+        "avgValueDelta": -13.1,
         "picksTracked": 13
       },
       {
         "team": "Book Club",
-        "avgValueDelta": -27.5,
+        "avgValueDelta": -27.3,
+        "picksTracked": 13
+      },
+      {
+        "team": "UM FSU friends",
+        "avgValueDelta": -30.3,
         "picksTracked": 13
       }
     ]
